@@ -5,8 +5,8 @@ Catching a bug is very hard sometimes. And it becomes even harder for us develop
 
 Relevant informations that should be in the bug report are:
 
-Bforartists version number
-The OS. Windows 7, 8, 10, Linux, Mac ?
-The graphics card
-A detailled description how to reproduce the bug
-Example material. A screenshot, a blend file, Or even a short video
+* Bforartists version number
+* The OS. Windows 7, 8, 10, Linux, Mac ?
+* The graphics card
+* A detailled description how to reproduce the bug
+* Example material. A screenshot, a blend file, Or even a short video
