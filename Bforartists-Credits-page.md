@@ -1,4 +1,4 @@
-The Bforartists Project started at 2.7.2015 Here you can find the list of people that were and are involved into the Bforartists Project. The list comes in no particular order.
+The Bforartists Project started at 2.6.2015 Here you can find the list of people that were and are involved into the Bforartists Project. The list comes in no particular order.
 
 Founder:
 
