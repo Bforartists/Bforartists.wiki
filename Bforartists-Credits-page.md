@@ -1,47 +1,46 @@
 The Bforartists Project started at 2.6.2015 Here you can find the list of people that were and are involved into the Bforartists Project. The list comes in no particular order.
 
-Founder:
+**Founder:**
 
-Reiner "Tiles" Prokein
+* Reiner "Tiles" Prokein
 
 Committers:
 
-Reiner "Tiles" Prokein
-Mox Fulder
-fjuhec ( Francesc Juhe )
-DMJC
-Stan
-Steve Streeting
-Draise
-davis
+* Reiner "Tiles" Prokein
+* Mox Fulder
+* fjuhec ( Francesc Juhe )
+* DMJC
+* Stan
+* Steve Streeting
+* Draise
+* davis
 
 Mac Build:
 
-Andre Lauzon
-c4dguy
+* Andre Lauzon
+* c4dguy
 
 Linux Build:
 
-fjuhec ( Francesc Juhe )
+* fjuhec ( Francesc Juhe )
 
 Documentation / Webpage / Promotion:
 
-Goldwing Studios
-Reiner "Tiles" Prokein
-Draise
-davis
+* Goldwing Studios
+* Reiner "Tiles" Prokein
+* Draise
+* davis
 
 Splash screens:
 
-Bforartists 0.5.0 - TiLation
-All others - Reiner " Tiles " Prokein
-
-davis - made the new Logo in the splash screen
+* Bforartists 0.5.0 - TiLation
+* All others - Reiner " Tiles " Prokein
+* davis - made the new Logo in the splash screen
 
 Themes:
 
-Tetsuoo  - Cinema4D theme
-Reiner "Tiles" Prokein - Bforartists Themes
+* Tetsuoo  - Cinema4D theme
+* Reiner "Tiles" Prokein - Bforartists Themes
 
 Windows Installer:
 
