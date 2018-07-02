@@ -33,9 +33,9 @@ Documentation / Webpage / Promotion:
 
 Splash screens:
 
-* Bforartists 0.5.0 - TiLation
-* All others - Reiner " Tiles " Prokein
-* davis - made the new Logo in the splash screen
+* TiLation
+* Reiner " Tiles " Prokein
+* davis - also made the new Logo in the splash screen
 
 Themes:
 
