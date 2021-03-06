@@ -9,14 +9,13 @@ My procedure is, i have a Blender version installed. Once a week i create a copy
 This duplicate is needed to compare what has changed between the merges.
 
 I have the blender repo in the same folder than my Bforartists repo, to have the same libs for both. At my local drive E
-So at cmd i type:
+Assuming we have placed our git clone in a Projects folder in our user folder, we'd run the following:
 
 ```
-e:
-cd e:\bforartists\blender
-make update
-git submodule foreach git pull –rebase origin master
-make
+bash-3.2$ cd ~/Projects/blender
+bash-3.2$ make update
+bash-3.2$ git submodule foreach git pull –rebase origin master
+bash-3.2$ make
 ```
 
 This updates the code base, the libraries and the addons, and starts to compile Blender.
@@ -28,7 +27,7 @@ On with Bforartists repo.
 I have added Blender as a remote. This can be done at the Git console with
 
 ```
-git remote add blender git://git.blender.org/blender.git
+bash-3.2$ git remote add blender git://git.blender.org/blender.git
 ```
 
 This step is just needed the very first time! We need to be able to pull the Blender code into Bforartists to merge it there.
@@ -38,7 +37,7 @@ This step is just needed the very first time! We need to be able to pull the Ble
 Then follows a merge of the bforartists master into the sync_blender_master at the Git console.
 
 ```
-git merge bforartists/master
+bash-3.2$ git merge bforartists/master
 ```
 
 This shouldn’t throw any errors or conflicts.
@@ -49,7 +48,7 @@ Blender should have finished now with compiling. Check if it starts. I had some 
 Open the git console and type
 
 ```
-git merge blender/master
+bash-3.2$ git merge blender/master
 ```
 
 This one will now nearly always throw an “Automatic merge has failed” error. And we have arrived at the merge conflicts. Choose Resolve in tortoisegit, and you will get a list of the conflict files. In this list, copy full paths, and paste them into a text file so that you can go through them one by one. Save it.
@@ -58,7 +57,7 @@ This one will now nearly always throw an “Automatic merge has failed” error.
 
 How to resolve the merge conflicts is a question of personal preference. You can resolve these errors already in Tortoisegit or Sourcetree, one by one.
 
-Or you can do it as i do, by selecting all, right clicking and choose resolve all errors by using the master (head). And then open Meld now to compare what has changed in the single files. This can be done by either compare the two Blender repositories, and then apply the changes that you find to the corresponding file in Bforartists. Or by comparing the trouble files directly between Blender and Bforartists.
+Or you can do it as I do, by selecting all, right clicking and choose resolve all errors by using the master (head). And then open Meld now to compare what has changed in the single files. This can be done by either compare the two Blender repositories, and then apply the changes that you find to the corresponding file in Bforartists. Or by comparing the trouble files directly between Blender and Bforartists.
 
 And in case everything fails, we have still the copy of the repository before the merge. That way we can start over. This copy is also important to grab old files like the addons. It happens quite often that a merge removes this folders. Addons and translations are sub modules in Blender. We have them in the repo.
 
