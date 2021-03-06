@@ -1,10 +1,10 @@
 Regarding the merge, every programmer with some experience with Git should be able to do it. So i wouldn’t worry too much about it. What is time consuming is to learn the for us important code parts so that you don’t accidentally kill what we have build already.
 
-# Short tutorial:
+## Short tutorial:
 
 My procedure is, i have a Blender version installed. Once a week i create a copy of the Blender repo and update it. Which happens at the console. Let’s assume you have cloned the repository of Blender already.
 
-## First, create a duplicate of the Blender repository.
+### First, create a duplicate of the Blender repository.
 
 This duplicate is needed to compare what has changed between the merges.
 
@@ -23,7 +23,7 @@ This updates the code base, the libraries and the addons, and starts to compile 
 
 On with Bforartists repo.
 
-## Switch the bforartists repo to the branch sync_blender master.
+### Switch the bforartists repo to the branch sync_blender master.
 
 I have added Blender as a remote. This can be done at the Git console with
 
@@ -33,7 +33,7 @@ git remote add blender git://git.blender.org/blender.git
 
 This step is just needed the very first time! We need to be able to pull the Blender code into Bforartists to merge it there.
 
-## Fetch all with tortoisegit/SourceTree. 
+### Fetch all with tortoisegit/SourceTree. 
 
 Then follows a merge of the bforartists master into the sync_blender_master at the Git console.
 
@@ -54,7 +54,7 @@ git merge blender/master
 
 This one will now nearly always throw an “Automatic merge has failed” error. And we have arrived at the merge conflicts. Choose Resolve in tortoisegit, and you will get a list of the conflict files. In this list, copy full paths, and paste them into a text file so that you can go through them one by one. Save it.
 
-## Resolve the Merge Conflicts.
+### Resolve the Merge Conflicts.
 
 How to resolve the merge conflicts is a question of personal preference. You can resolve these errors already in Tortoisegit or Sourcetree, one by one.
 
