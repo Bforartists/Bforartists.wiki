@@ -99,7 +99,7 @@ set CMAKE OPTIX\_INCLUDE\_DIR option to /usr/local/NVIDIA-OptiX-SDK-7.1.0-linux6
 
 
 # Make sure you have enough storage in both home and root partitions
-# ~20GB for normal build, roughly double for debug builds
+# 1.8 git + 4 lib/tests + 4 build folder
 
 1. Update the Apt repository cache
 
