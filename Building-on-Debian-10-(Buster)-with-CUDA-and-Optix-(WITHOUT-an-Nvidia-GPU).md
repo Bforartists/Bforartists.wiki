@@ -1,3 +1,7 @@
+# Make sure you have enough storage in both home and root partitions
+# 1.8 GB source + 4 lib/tests + 4 build folder + ~100 CUDA and Optix
+
+
 # Setup GCC-9.3.0
 
 1. Download GCC 9.3.0  
@@ -96,10 +100,6 @@ https://developer.nvidia.com/designworks/optix/downloads/7.1.0/linux64
 
 
 set CMAKE OPTIX\_INCLUDE\_DIR option to /usr/local/NVIDIA-OptiX-SDK-7.1.0-linux64-x86_64/include
-
-
-# Make sure you have enough storage in both home and root partitions
-# 1.8 GB source + 4 lib/tests + 4 build folder + ~100 CUDA and Optix
 
 1. Update the Apt repository cache
 
