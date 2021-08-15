@@ -1,9 +1,9 @@
 # Setup GCC-9.3.0
 
-1. Download GCC 9.3.0
+1. Download GCC 9.3.0  
 https://ftp.gnu.org/gnu/gcc/gcc-9.3.0/gcc-9.3.0.tar.xz
 
-2. Install GCC dependencies
+2. Install GCC dependencies  
 cd to GCC source and execute
 `./contrib/download_prerequisites`
 
