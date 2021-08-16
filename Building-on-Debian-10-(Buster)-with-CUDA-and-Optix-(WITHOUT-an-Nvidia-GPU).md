@@ -1,5 +1,5 @@
 # Make sure you have enough storage in both home and root partitions
-# 1.8 GB source + 4 lib/tests + 4 build folder + ~100 CUDA and Optix
+1.8 GB source + 4 GB SVN libraries and tests + 4 GB build folder (about double for debug build) + ~100 MB CUDA and Optix
 
 
 # Setup GCC-9.3.0
