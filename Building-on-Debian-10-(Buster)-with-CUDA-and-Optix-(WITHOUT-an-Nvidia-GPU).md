@@ -52,31 +52,31 @@ Instructions adapted from: https://docs.nvidia.com/cuda/cuda-installation-guide-
 
 1. Install repository meta-data:
 
-`sudo add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos/debian10/x86_64/ /"`
+`sudo add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos/debian10/x86_64/ /"`  
 
 if you get command not found error for add-apt-repository
 
-`sudo apt-get install software-properties-common`
+`sudo apt-get install software-properties-common`  
 
 
 2. Installing the CUDA public GPG key
 
-`sudo apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/debian10/x86_64/7fa2af80.pub`
+`sudo apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/debian10/x86_64/7fa2af80.pub`  
 
 
 3. Enable the contrib repository:
 
-`sudo add-apt-repository contrib`
+`sudo add-apt-repository contrib`  
 
 
 4. Update the Apt repository cache
 
-`sudo apt-get update`
+`sudo apt-get update`  
 
 
 5. Install CUDA (toolkit only without display driver)
 
-`sudo apt-get -y install cuda-toolkit-11-1`
+`sudo apt-get -y install cuda-toolkit-11-1`  
 
 
 # Setup Optix SDK 7.1 (Doesn't require Nvidia GPU to compile BFA/Blender)
@@ -88,43 +88,43 @@ https://developer.nvidia.com/designworks/optix/downloads/7.1.0/linux64
 
 2. Navigate to where you downloaded the .sh file (e.g ~/Downloads)
 
-`cd ~/Downloads`
+`cd ~/Downloads` 
 
 
 3. Extract the SDK
 
-`chmod +x NVIDIA-OptiX-SDK-7.1.0-linux64-x86_64.sh`
-`./NVIDIA-OptiX-SDK-7.1.0-linux64-x86_64.sh`
+`chmod +x NVIDIA-OptiX-SDK-7.1.0-linux64-x86_64.sh`  
+`./NVIDIA-OptiX-SDK-7.1.0-linux64-x86_64.sh`  
 
-`sudo cp -R NVIDIA-OptiX-SDK-7.1.0-linux64-x86_64 /usr/local/`
+`sudo cp -R NVIDIA-OptiX-SDK-7.1.0-linux64-x86_64 /usr/local/`  
 
 
 set CMAKE OPTIX\_INCLUDE\_DIR option to /usr/local/NVIDIA-OptiX-SDK-7.1.0-linux64-x86_64/include
 
 1. Update the Apt repository cache
 
-`sudo apt-get update`
+`sudo apt-get update`  
 
 
 2. Install dependencies
 
-`sudo apt-get install build-essential git subversion cmake libx11-dev libxxf86vm-dev libxcursor-dev libxi-dev libxrandr-dev libxinerama-dev libglew-dev libpulse-dev libjack-jackd2-dev`
+`sudo apt-get install build-essential git subversion cmake libx11-dev libxxf86vm-dev libxcursor-dev libxi-dev libxrandr-dev libxinerama-dev libglew-dev libpulse-dev libjack-jackd2-dev`  
 
 
 3. Clone Bforartists' GitHub repository:
 
-`mkdir ~/bforartists-git`
-`cd ~/bforartists-git`
-`git clone https://github.com/Bforartists/Bforartists.git`
+`mkdir ~/bforartists-git`  
+`cd ~/bforartists-git`  
+`git clone https://github.com/Bforartists/Bforartists.git`  
 
 
 4. Download precompiled libraries
 
-`mkdir ~/bforartists-git/lib`
-`cd ~/bforartists-git/lib`
-`svn checkout https://svn.blender.org/svnroot/bf-blender/trunk/lib/linux_centos7_x86_64`
+`mkdir ~/bforartists-git/lib`  
+`cd ~/bforartists-git/lib`  
+`svn checkout https://svn.blender.org/svnroot/bf-blender/trunk/lib/linux_centos7_x86_64`  
 
 
 5. Compile Bforartists with CUDA and OPTIX
-`cd ~/bforartists-git/Bforartists`
-`make release`
+`cd ~/bforartists-git/Bforartists`  
+`make release`  
