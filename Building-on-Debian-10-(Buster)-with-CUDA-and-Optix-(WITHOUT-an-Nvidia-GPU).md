@@ -93,6 +93,7 @@ https://developer.nvidia.com/designworks/optix/downloads/7.1.0/linux64
 3. Extract the SDK
 
 `chmod +x NVIDIA-OptiX-SDK-7.1.0-linux64-x86_64.sh`  
+
 `./NVIDIA-OptiX-SDK-7.1.0-linux64-x86_64.sh`  
 
 `sudo cp -R NVIDIA-OptiX-SDK-7.1.0-linux64-x86_64 /usr/local/`  
@@ -113,17 +114,22 @@ set CMAKE OPTIX\_INCLUDE\_DIR option to /usr/local/NVIDIA-OptiX-SDK-7.1.0-linux6
 3. Clone Bforartists' GitHub repository:
 
 `mkdir ~/bforartists-git`  
+
 `cd ~/bforartists-git`  
+
 `git clone https://github.com/Bforartists/Bforartists.git`  
 
 
 4. Download precompiled libraries
 
 `mkdir ~/bforartists-git/lib`  
+
 `cd ~/bforartists-git/lib`  
+
 `svn checkout https://svn.blender.org/svnroot/bf-blender/trunk/lib/linux_centos7_x86_64`  
 
 
 5. Compile Bforartists with CUDA and OPTIX
 `cd ~/bforartists-git/Bforartists`  
+
 `make release`  
