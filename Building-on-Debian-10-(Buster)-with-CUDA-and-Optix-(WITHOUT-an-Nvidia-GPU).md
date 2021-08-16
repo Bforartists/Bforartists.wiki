@@ -12,7 +12,6 @@ cd to GCC source and execute
 `./contrib/download_prerequisites`
 
 3. Compile and install GCC
-
 ```
 cd ~/Downloads
 mkdir build
