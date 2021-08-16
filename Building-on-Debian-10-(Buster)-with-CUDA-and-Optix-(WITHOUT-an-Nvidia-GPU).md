@@ -130,6 +130,7 @@ set CMAKE OPTIX\_INCLUDE\_DIR option to /usr/local/NVIDIA-OptiX-SDK-7.1.0-linux6
 
 
 5. Compile Bforartists with CUDA and OPTIX
+
 `cd ~/bforartists-git/Bforartists`  
 
 `make release`  
