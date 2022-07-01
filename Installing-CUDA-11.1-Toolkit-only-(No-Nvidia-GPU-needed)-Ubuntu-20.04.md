@@ -6,6 +6,6 @@ if you don't have wget, install it `sudo apt install wget`
 4. Install new Nvidia signing key:  
 `sudo apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/3bf863cc.pub`  
 info: https://developer.nvidia.com/blog/updating-the-cuda-linux-gpg-repository-key/
-5. Add the repo `sudo add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/ /"`
+5. Add CUDA Ubuntu 20.04 repo `sudo add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/ /"`
 6. Update packages list `sudo apt-get update`
 7. Install CUDA Toolkit only `sudo apt-get -y install cuda-toolkit-11-1`
