@@ -3,7 +3,8 @@
 2. Download CUDA Ubuntu 20.04 repo pin file:  
 `wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/cuda-ubuntu2004.pin`  
 if you don't have wget, install it `sudo apt install wget`
-3. Move the pin file to apt preferences folder `sudo mv cuda-ubuntu2004.pin /etc/apt/preferences.d/cuda-repository-pin-600`
+3. Move the pin file to apt preferences folder  
+`sudo mv cuda-ubuntu2004.pin /etc/apt/preferences.d/cuda-repository-pin-600`
 4. Install new Nvidia signing key:  
 `sudo apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/3bf863cc.pub`  
 info: https://developer.nvidia.com/blog/updating-the-cuda-linux-gpg-repository-key/
