@@ -1,4 +1,4 @@
-See here for a method that works better on other Debian based distros (e.g. Deepin, use the Ubuntu 20.x repos): https://rocmdocs.amd.com/en/latest/Installation_Guide/Installation_new.html#using-package-manager-on-ubuntu
+See here for a method that works better on other Debian based distros (e.g. Deepin, use the Ubuntu 18.x repos): https://rocmdocs.amd.com/en/latest/Installation_Guide/Installation_new.html#using-package-manager-on-ubuntu
 
 You only need three commands,
 note that --no-dkms option in the 3rd command skips installation of GPU drivers, GPU drivers should not be needed to compile,
