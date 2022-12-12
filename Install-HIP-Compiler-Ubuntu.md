@@ -1,8 +1,16 @@
 You only need three commands,
 
+# Ubuntu 20.04
 ```
 wget https://repo.radeon.com/amdgpu-install/22.10/ubuntu/focal/amdgpu-install_22.10.50100-1_all.deb
 sudo apt-get install ./amdgpu-install_22.10.50100-1_all.deb
+sudo amdgpu-install --usecase=rocm --no-dkms
+```
+
+# Ubuntu 22.04
+```
+wget https://repo.radeon.com/amdgpu-install/5.4/ubuntu/jammy/amdgpu-install_5.4.50400-1_all.deb
+sudo apt-get install ./amdgpu-install_5.4.50400-1_all.deb
 sudo amdgpu-install --usecase=rocm --no-dkms
 ```
 
