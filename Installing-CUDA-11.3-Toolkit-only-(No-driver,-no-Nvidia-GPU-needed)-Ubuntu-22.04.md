@@ -5,7 +5,7 @@
 `wget https://developer.download.nvidia.com/compute/cuda/repos/$distro/$arch/cuda-keyring_1.0-1_all.deb`  
 `sudo dpkg -i cuda-keyring_1.0-1_all.deb`
 
-3. Install CUDA toolkit
+3. Install CUDA toolkit:  
 ```
 wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-ubuntu2204.pin
 sudo mv cuda-ubuntu2204.pin /etc/apt/preferences.d/cuda-repository-pin-600
