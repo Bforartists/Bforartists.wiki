@@ -1,9 +1,13 @@
 1. Install "add-apt-repository" tool and wget:  
-`sudo apt install -y software-properties-common wget`
+```
+sudo apt install -y software-properties-common wget
+```
 
 2. Install cuda-keyring package:  
-`wget https://developer.download.nvidia.com/compute/cuda/repos/$distro/$arch/cuda-keyring_1.0-1_all.deb`  
-`sudo dpkg -i cuda-keyring_1.0-1_all.deb`
+```
+wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.0-1_all.deb
+sudo dpkg -i cuda-keyring_1.0-1_all.deb
+```
 
 3. Install CUDA toolkit:  
 ```
