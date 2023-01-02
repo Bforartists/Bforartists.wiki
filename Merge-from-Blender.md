@@ -1,4 +1,4 @@
-Regarding the merge, every programmer with some experience with Git should be able to do it. So i wouldn’t worry too much about it. What is time consuming is to learn the for us important code parts so that you don’t accidentally kill what we have build already.
+Regarding the merge, every programmer with some experience with Git should be able to do it. So I wouldn’t worry too much about it. What is time consuming is to learn what code is important for Bforartist so that you don’t accidentally erase what is built already.
 
 ## Short tutorial:
 
