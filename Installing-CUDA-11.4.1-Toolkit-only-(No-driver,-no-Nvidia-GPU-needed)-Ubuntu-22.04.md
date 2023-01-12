@@ -7,3 +7,6 @@ wget https://developer.download.nvidia.com/compute/cuda/11.4.1/local_installers/
 ```
 sudo sh cuda_11.4.1_470.57.02_linux.run --silent --no-drm --no-opengl-libs --toolkit --override
 ```
+
+Note: CUDA 11.4.1 is the minimum CUDA version that supports GCC 11,
+it is also the same version used by official Blender builds, you can check current version used by Blender [here](https://developer.blender.org/diffusion/B/browse/master/build_files/config/pipeline_config.yaml$55)
