@@ -11,6 +11,7 @@ sudo dnf install wayland-devel wayland-protocols-devel libxkbcommon-devel dbus-d
 Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Linux)
 
 ## Install OptiX (TODO)
+## Install HIP
 
 ## Download sources
 ```
