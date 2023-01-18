@@ -1,4 +1,6 @@
-## Install packages
+Steps marked with * usually only need to be done once
+
+## Install packages*
 ```
 sudo dnf update
 sudo dnf install scl-utils gcc-toolset-11 bash python3
@@ -7,20 +9,20 @@ sudo dnf install gcc gcc-c++ git subversion make cmake mesa-libGL-devel mesa-lib
 sudo dnf install wayland-devel wayland-protocols-devel libxkbcommon-devel dbus-devel kernel-headers
 ```
 
-## Install CUDA
+## Install CUDA*
 Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Linux)
 
-## Install OptiX (TODO)
-## Install HIP (TODO)
+## Install OptiX (TODO)*
+## Install HIP (TODO)*
 
-## Download sources
+## Download sources*
 ```
 mkdir ~/bfa-git
 cd ~/bfa-git
 git clone https://github.com/Bforartists/Bforartists.git
 ```
 
-## Download libraries
+## Download libraries*
 ```
 mkdir ~/bfa-git/lib
 cd ~/bfa-git/lib
