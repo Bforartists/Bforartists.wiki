@@ -28,8 +28,8 @@ svn checkout https://svn.blender.org/svnroot/bf-blender/trunk/lib/linux_x86_64_g
 
 ## Update and build
 ```
-cd ~/bfa-git/Bforartists
 scl enable gcc-toolset-11 bash
+cd ~/bfa-git/Bforartists
 make update
 make release
 ```
