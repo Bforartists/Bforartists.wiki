@@ -42,3 +42,7 @@ make release
 cd ~/bfa-git/build_linux_release
 cpack -G TGZ
 ```
+or .zip
+```
+cpack -G ZIP
+```
