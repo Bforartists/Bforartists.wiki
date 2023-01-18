@@ -7,7 +7,9 @@ sudo dnf install gcc gcc-c++ git subversion make cmake mesa-libGL-devel mesa-lib
 sudo dnf install wayland-devel wayland-protocols-devel libxkbcommon-devel dbus-devel kernel-headers
 ```
 
-## Install CUDA (TODO)
+## Install CUDA
+Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Linux)
+
 ## Install OptiX (TODO)
 
 ## Download sources
