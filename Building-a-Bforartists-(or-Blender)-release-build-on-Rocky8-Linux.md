@@ -7,9 +7,26 @@ sudo dnf install gcc gcc-c++ git subversion make cmake mesa-libGL-devel mesa-lib
 sudo dnf install wayland-devel wayland-protocols-devel libxkbcommon-devel dbus-devel kernel-headers
 ```
 
+## Install CUDA (TODO)
+## Install OptiX (TODO)
+
 ## Download sources
+```
+mkdir ~/bfa-git
+cd ~/bfa-git
+git clone https://github.com/Bforartists/Bforartists.git
+```
+
+## Download libraries
 ```
 mkdir ~/bfa-git/lib
 cd ~/bfa-git/lib
 svn checkout https://svn.blender.org/svnroot/bf-blender/trunk/lib/linux_x86_64_glibc_228
+```
+
+## Update and build
+```
+cd ~/bfa-git/Bforartists
+make update
+make
 ```
