@@ -28,5 +28,5 @@ svn checkout https://svn.blender.org/svnroot/bf-blender/trunk/lib/linux_x86_64_g
 ```
 cd ~/bfa-git/Bforartists
 make update
-make
+make release
 ```
