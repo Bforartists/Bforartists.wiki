@@ -36,3 +36,9 @@ cd ~/bfa-git/Bforartists
 make update
 make release
 ```
+
+## Create a .tar.gz package
+```
+cd ~/bfa-git/build_linux_release
+cpack -G TGZ
+```
