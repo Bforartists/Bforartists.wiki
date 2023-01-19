@@ -1,4 +1,4 @@
-1. Sign-in and download the self-extractable script from Nvidia's website
+1. Sign-in and download the self-extractable script from Nvidia's website  
 https://developer.nvidia.com/optix/downloads/7.3.0/linux64
 
 2. Open a terminal where you downloaded the script
