@@ -37,6 +37,7 @@ cd ~/bfa-git/Bforartists
 make update
 BUILD_CMAKE_ARGS="-DOPTIX_INCLUDE_DIR=/usr/local/NVIDIA-OptiX-SDK-7.3.0-linux64-x86_64/include" make release
 ```
+Note: you can also add `source scl_source enable gcc-toolset-11` to your `~/.bash_profile` to avoid running `scl enable gcc-toolset-11 bash` every time before compiling
 
 ## Create a .tar.gz package
 ```
