@@ -30,7 +30,7 @@ cd ~/bfa-git/lib
 svn checkout https://svn.blender.org/svnroot/bf-blender/trunk/lib/linux_x86_64_glibc_228
 ```
 
-## Update and build a release with OptiX
+## Update and build a release with path to OptiX supplied
 ```
 scl enable gcc-toolset-11 bash
 cd ~/bfa-git/Bforartists
@@ -38,6 +38,7 @@ make update
 BUILD_CMAKE_ARGS="-DOPTIX_ROOT_DIR=/usr/local/NVIDIA-OptiX-SDK-7.3.0-linux64-x86_64" make release
 ```
 Note: you can also add `source scl_source enable gcc-toolset-11` to your `~/.bash_profile` to avoid running `scl enable gcc-toolset-11 bash` every time before compiling
+TIP: you can increase number of parallel oneAPI compilers using this CMake variable `SYCL_OFFLINE_COMPILER_PARALLEL_JOBS`, default is 1, (hopefully increasing that number makes compilation faster, but takes much more ram from 8 to 12 GB according to Blender/Intel developers, relevant CMakeLists line <https://github.com/blender/blender/blob/7f81d18ffecabffc7dc000117230631e6f433eae/intern/cycles/kernel/CMakeLists.txt#L729>)
 
 ## Create a .tar.gz package
 ```
