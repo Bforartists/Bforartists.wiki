@@ -33,7 +33,7 @@ gpgkey=https://repo.radeon.com/rocm/rocm.gpg.key
 * save and exit the file using Ctrl+S followed by Ctrl+X
 ```
 sudo yum clean all
-sudo yum install rocm-hip-sdk
+sudo yum --enablerepo=powertools install rocm-hip-sdk
 ```
 
 More Details: https://rocmdocs.amd.com/en/latest/Installation_Guide/Installation_new.html
