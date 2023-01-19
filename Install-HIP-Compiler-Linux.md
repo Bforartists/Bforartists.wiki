@@ -19,7 +19,7 @@ also not installing GPU drivers is best when you are compiling in a docker conta
 ```
 sudo yum install kernel-headers-`uname -r` kernel-devel-`uname -r`
 sudo yum install epel-release
-nano /etc/yum.repos.d/rocm.repo
+sudo nano /etc/yum.repos.d/rocm.repo
 ```
 * paste this text into the file
 ```
