@@ -12,7 +12,8 @@ sudo dnf install wayland-devel wayland-protocols-devel libxkbcommon-devel dbus-d
 ## Install CUDA*
 Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Linux)
 
-## Install OptiX (TODO)*
+## Install OptiX*
+Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Install-OptiX-7.3-on-Linux)
 ## Install HIP (TODO)*
 
 ## Download sources*
@@ -29,12 +30,12 @@ cd ~/bfa-git/lib
 svn checkout https://svn.blender.org/svnroot/bf-blender/trunk/lib/linux_x86_64_glibc_228
 ```
 
-## Update and build
+## Update and build a release with OptiX
 ```
 scl enable gcc-toolset-11 bash
 cd ~/bfa-git/Bforartists
 make update
-make release
+BUILD_CMAKE_ARGS="-DOPTIX_INCLUDE_DIR=/usr/local/NVIDIA-OptiX-SDK-7.3.0-linux64-x86_64/include" make release
 ```
 
 ## Create a .tar.gz package
