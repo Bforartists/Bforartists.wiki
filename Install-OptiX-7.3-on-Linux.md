@@ -13,7 +13,7 @@ chmod +x ./NVIDIA-OptiX-SDK-7.3.0-linux64-x86_64.sh
 sudo ./NVIDIA-OptiX-SDK-7.3.0-linux64-x86_64.sh --prefix=/usr/local --include-subdir --skip-license
 ```
 
-5. Now you can supply path to OptiX include directory when building
+5. Now you can supply path to OptiX root directory when building
 ```
 BUILD_CMAKE_ARGS="-DOPTIX_ROOT_DIR=/usr/local/NVIDIA-OptiX-SDK-7.3.0-linux64-x86_64" make release
 ```
