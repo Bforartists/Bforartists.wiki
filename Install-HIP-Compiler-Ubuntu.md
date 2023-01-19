@@ -25,7 +25,7 @@ nano /etc/yum.repos.d/rocm.repo
 ```
 [rocm]
 name=rocm
-baseurl=https://repo.radeon.com/rocm/centos8/5.2.5/
+baseurl=https://repo.radeon.com/rocm/centos8/5.2.5/main/
 enabled=1
 gpgcheck=1
 gpgkey=https://repo.radeon.com/rocm/rocm.gpg.key
