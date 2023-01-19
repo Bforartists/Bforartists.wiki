@@ -15,7 +15,7 @@ sudo amdgpu-install --usecase=rocm --no-dkms
 note that --no-dkms option in the 3rd command skips installation of GPU drivers, GPU drivers should not be needed to compile,
 also not installing GPU drivers is best when you are compiling in a docker container or a virtual machine, cloud or if you don't have an AMD GPU, or don't want to replace your drivers
 
-## ~~Rocky 8~~ (NOT WORKING AT THE MOMENT)
+## Rocky 8
 ```
 sudo yum install kernel-headers-`uname -r` kernel-devel-`uname -r`
 sudo yum install epel-release
