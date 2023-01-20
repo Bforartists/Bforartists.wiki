@@ -25,7 +25,7 @@ sudo nano /etc/yum.repos.d/rocm.repo
 ```
 [rocm]
 name=rocm
-baseurl=https://repo.radeon.com/rocm/rhel8/rpm/
+baseurl=https://repo.radeon.com/rocm/rhel8/5.3.2/main/
 enabled=1
 gpgcheck=1
 gpgkey=https://repo.radeon.com/rocm/rocm.gpg.key
