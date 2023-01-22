@@ -35,5 +35,10 @@ gpgkey=https://repo.radeon.com/rocm/rocm.gpg.key
 sudo yum clean all
 sudo yum --enablerepo=powertools install rocm-hip-sdk
 ```
+lock version for all installed rocm packages so that dnf and yum won't complain when updating
+```
+sudo dnf install python3-dnf-plugin-versionlock
+sudo dnf versionlock add rocm*
+```
 
 More Details: https://rocmdocs.amd.com/en/latest/Installation_Guide/Installation_new.html
