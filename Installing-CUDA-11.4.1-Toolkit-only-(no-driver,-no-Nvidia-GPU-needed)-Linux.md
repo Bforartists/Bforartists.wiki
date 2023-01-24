@@ -13,3 +13,10 @@ it is also the same version used by official Blender release builds as of 18 Jan
 
 **Important note**: CUDA 11.4.1 has a problem with the GLIBC version on Ubuntu 22, so it is recommended to install a newer CUDA version when building on Ubuntu 22 (confirmed CUDA 11.5.1 fixes it), but it might drop support for some older Nvidia cards. 11.5.1 might or might not drop that many cards, newer versions drop more cards, 11.7 for example drops more cards.
 more details: <https://devtalk.blender.org/t/cant-build-cuda-optix-kernels-opensuse/21263/4>
+
+Here are the specific commands for CUDA 11.5.1:
+```
+wget https://developer.download.nvidia.com/compute/cuda/11.5.1/local_installers/cuda_11.5.1_495.29.05_linux.run
+sudo sh cuda_11.5.1_495.29.05_linux.run --silent --no-drm --no-opengl-libs --toolkit --override
+
+```
