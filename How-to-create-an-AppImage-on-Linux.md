@@ -1,7 +1,12 @@
 1. Navigate to build folder (for example the "build_linux_release" folder)
 2. Run the following commands
+
+**If** on Rocky 8 run this before the rest of commands, if on Ubuntu skip this:
 ```
 sudo dnf install -y wget fuse
+```
+Rest of commands
+```
 cpack -G TGZ
 mv Bforartists-*-Linux.tar.gz Bforartists-Linux.tar.gz
 wget https://gist.githubusercontent.com/iyadahmed/f7a0c2075dac721a61027308d1b776dd/raw/abb11116a2b9d53913094c7839515bb44a6f3f95/Bforartists.yml
