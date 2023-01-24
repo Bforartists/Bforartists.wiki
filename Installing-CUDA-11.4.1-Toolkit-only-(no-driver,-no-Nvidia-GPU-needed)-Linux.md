@@ -11,5 +11,5 @@ sudo sh cuda_11.4.1_470.57.02_linux.run --silent --no-drm --no-opengl-libs --too
 Note: CUDA 11.4.1 is the minimum CUDA version that supports GCC 11,
 it is also the same version used by official Blender release builds as of 18 Jan 2023, you can check current version used by Blender [here](https://developer.blender.org/diffusion/B/browse/master/build_files/config/pipeline_config.yaml$55)
 
-**Important note**: CUDA 11.4.1 has a problem with the GLIBC version on Ubuntu 22, so it is recommended to install a newer CUDA version when building on Ubuntu 22 (confirmed CUDA 11.5.1 fixes it), but it might drop support for some older Nvidia cards. 11.5.1 might or might not drop that many cards, 11.7 for example drops more cards.
+**Important note**: CUDA 11.4.1 has a problem with the GLIBC version on Ubuntu 22, so it is recommended to install a newer CUDA version when building on Ubuntu 22 (confirmed CUDA 11.5.1 fixes it), but it might drop support for some older Nvidia cards. 11.5.1 might or might not drop that many cards, newer versions drop more cards, 11.7 for example drops more cards.
 more details: <https://devtalk.blender.org/t/cant-build-cuda-optix-kernels-opensuse/21263/4>
