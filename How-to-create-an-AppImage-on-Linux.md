@@ -1,7 +1,7 @@
 1. Navigate to build folder (for example the "build_linux_release" folder)
 2. Run the following commands
 
-**If** on Rocky 8 run this before the rest of commands, if on Ubuntu skip this:
+**If** on Rocky 8 run this before the rest of commands, if on Ubuntu or other skip this:
 ```
 sudo dnf install -y wget fuse
 ```
