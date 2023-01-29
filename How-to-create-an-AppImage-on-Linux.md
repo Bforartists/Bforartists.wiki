@@ -7,7 +7,7 @@ sudo dnf install -y wget fuse
 ```
 **if** on Ubuntu 22:
 ```
-sudo apt install libfuse2
+sudo apt install -y curl libfuse2
 ```
 
 Rest of commands
@@ -19,11 +19,6 @@ wget https://gist.githubusercontent.com/iyadahmed/f7a0c2075dac721a61027308d1b776
 curl -o pkg2appimage.AppImage -L https://github.com/AppImageCommunity/pkg2appimage/releases/download/continuous/pkg2appimage-1807-x86_64.AppImage
 chmod +x ./pkg2appimage.AppImage
 ./pkg2appimage.AppImage Bforartists.yml
-```
-At Ubuntu you might need to install curl and fuse while the process. The curl version number may change in the future.
-```
-sudo apt install curl # version 7.81.0-1ubuntu1.7
-sudo apt install fuse
 ```
 
 if everything went well the AppImage should be inside a directory named "out", you are free to rename the AppImage to indicate the release number
