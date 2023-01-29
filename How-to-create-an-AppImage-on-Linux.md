@@ -14,5 +14,10 @@ curl -o pkg2appimage.AppImage -L https://github.com/AppImageCommunity/pkg2appima
 chmod +x ./pkg2appimage.AppImage
 ./pkg2appimage.AppImage Bforartists.yml
 ```
+At Ubuntu you might need to install curl and fuse while the process. The curl version number may change in the future.
+```
+sudo apt install curl # version 7.81.0-1ubuntu1.7
+sudo apt install fuse
+```
 
 if everything went well the AppImage should be inside a directory named "out", you are free to rename the AppImage to indicate the release number
