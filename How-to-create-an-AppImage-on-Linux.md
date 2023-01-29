@@ -1,11 +1,16 @@
 1. Navigate to build folder (for example the "build_linux_release" folder)
 2. Run the following commands
 
-**If** on Rocky 8 run this before the rest of commands, if on Ubuntu or other skip this:
+**If** on Rocky 8 run this:
 ```
 sudo dnf install -y wget fuse
 ```
-Rest of commands
+**if** on Ubuntu 22:
+```
+sudo apt install libfuse2
+```
+
+
 ```
 cpack -G TGZ
 mv Bforartists-*-Linux.tar.gz Bforartists-Linux.tar.gz
