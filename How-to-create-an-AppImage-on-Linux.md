@@ -10,6 +10,7 @@ sudo dnf install -y wget fuse
 sudo apt install libfuse2
 ```
 
+Rest of commands
 
 ```
 cpack -G TGZ
