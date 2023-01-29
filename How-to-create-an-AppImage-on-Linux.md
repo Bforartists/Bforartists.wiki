@@ -7,7 +7,7 @@ sudo dnf install -y wget fuse
 ```
 **if** on Ubuntu 22:
 ```
-sudo apt install -y curl libfuse2
+sudo apt install -y wget libfuse2
 ```
 
 Rest of commands
@@ -16,7 +16,7 @@ Rest of commands
 cpack -G TGZ
 mv Bforartists-*-Linux.tar.gz Bforartists-Linux.tar.gz
 wget https://iyadahmed.github.io/files/Bforartists.yml
-curl -o pkg2appimage.AppImage -L https://github.com/AppImageCommunity/pkg2appimage/releases/download/continuous/pkg2appimage-1807-x86_64.AppImage
+wget --output-document=pkg2appimage.AppImage https://github.com/AppImageCommunity/pkg2appimage/releases/download/continuous/pkg2appimage-1807-x86_64.AppImage
 chmod +x ./pkg2appimage.AppImage
 ./pkg2appimage.AppImage Bforartists.yml
 ```
