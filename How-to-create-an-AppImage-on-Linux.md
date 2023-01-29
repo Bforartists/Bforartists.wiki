@@ -15,7 +15,7 @@ Rest of commands
 ```
 cpack -G TGZ
 mv Bforartists-*-Linux.tar.gz Bforartists-Linux.tar.gz
-wget https://gist.githubusercontent.com/iyadahmed/f7a0c2075dac721a61027308d1b776dd/raw/abb11116a2b9d53913094c7839515bb44a6f3f95/Bforartists.yml
+wget https://iyadahmed.github.io/files/Bforartists.yml
 curl -o pkg2appimage.AppImage -L https://github.com/AppImageCommunity/pkg2appimage/releases/download/continuous/pkg2appimage-1807-x86_64.AppImage
 chmod +x ./pkg2appimage.AppImage
 ./pkg2appimage.AppImage Bforartists.yml
