@@ -43,4 +43,4 @@ sudo dnf install python3-dnf-plugin-versionlock
 sudo dnf versionlock add rocm*
 ```
 
-More Details: https://rocmdocs.amd.com/en/latest/Installation_Guide/Installation_new.html
+More Details: https://docs.amd.com/bundle/ROCm-Installation-Guide-v5.3.2/page/How_to_Install_ROCm.html
