@@ -35,7 +35,7 @@ gpgkey=https://repo.radeon.com/rocm/rocm.gpg.key
 * save and exit the file using Ctrl+S followed by Ctrl+X
 ```
 sudo yum clean all
-sudo yum --enablerepo=powertools install rocm-hip-sdk
+sudo yum -y --enablerepo=powertools install rocm-hip-sdk
 ```
 lock version for all installed rocm packages so that dnf and yum won't complain when updating
 ```
