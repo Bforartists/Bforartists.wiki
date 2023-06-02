@@ -5,19 +5,19 @@ sudo dnf install kernel-headers kernel-devel
 
 Add the AMDGPU repository to the system
 ```
-cat > /etc/yum.repos.d/amdgpu.repo << EOL
+cat > /etc/yum.repos.d/amdgpu.repo << EOF
 [amdgpu]
 name=amdgpu
 baseurl=https://repo.radeon.com/amdgpu/latest/rhel/9.1/main/x86_64
 enabled=1
 gpgcheck=1
 gpgkey=https://repo.radeon.com/rocm/rocm.gpg.key
-EOL
+EOF
 ```
 
 Add the ROCm Repository
 ```
-cat > /etc/yum.repos.d/rocm.repo << EOL
+cat > /etc/yum.repos.d/rocm.repo << EOF
 [rocm]
 name=rocm
 baseurl=https://repo.radeon.com/rocm/rhel9/rpm
@@ -25,6 +25,7 @@ enabled=1
 priority=50
 gpgcheck=1
 gpgkey=https://repo.radeon.com/rocm/rocm.gpg.key
+EOF
 ```
 
 Clean cached files from enabled repositories, just in case
