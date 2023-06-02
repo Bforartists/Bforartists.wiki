@@ -28,7 +28,7 @@ gpgkey=https://repo.radeon.com/rocm/rocm.gpg.key
 EOF
 ```
 
-Clean cached files from enabled repositories, just in case
+Clean cached files from enabled repositories
 ```
 sudo dnf clean all
 ```
