@@ -17,7 +17,7 @@ Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Installing-C
 Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Install-OptiX-7.3-on-Linux)
 
 ## Install HIP*
-Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Install-HIP-5.3.2-Compiler-Linux#rocky8)
+Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Install-HIP-5.3.2-Compiler-Linux#rocky-8)
 
 ## Download sources*
 ```
