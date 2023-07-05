@@ -2,6 +2,9 @@ Welcome to the Bforartists wiki!
 
 Here you will find some relevant informations about Bforartists. You can find additional documentation in the sidebar also. Take note, most of the documentation can be found on the website.
 
+# Guide of Conduct, Rules and Guidelines
+https://github.com/Bforartists/Bforartists/wiki/Development-Guide-of-Conduct,-Rules-and-Guidelines
+
 # Support Links
 
 ## Tutorials:
