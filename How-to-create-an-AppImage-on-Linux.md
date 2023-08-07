@@ -13,7 +13,7 @@ sudo apt install -y wget libfuse2
 get a tar.gz of Bforartists release and cd into the directory containing it, then:
 
 ```
-mv Bforartists-*-Linux.tar.gz Bforartists-Linux.tar.gz
+cp Bforartists-*-Linux.tar.gz Bforartists-Linux.tar.gz
 wget https://iyadahmed.github.io/files/Bforartists.yml
 wget --output-document=pkg2appimage.AppImage https://github.com/AppImageCommunity/pkg2appimage/releases/download/continuous/pkg2appimage-1807-x86_64.AppImage
 chmod +x ./pkg2appimage.AppImage
