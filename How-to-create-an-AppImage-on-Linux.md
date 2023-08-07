@@ -1,7 +1,7 @@
 1. Navigate to build folder (for example the "build_linux_release" folder)
 2. Run the following commands
 
-**If** on Rocky 8 run this:
+**If** on Rocky 8 (or 9) or Fedora run this:
 ```
 sudo dnf install -y wget fuse
 ```
