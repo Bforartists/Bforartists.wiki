@@ -21,3 +21,9 @@ wget https://developer.download.nvidia.com/compute/cuda/11.5.1/local_installers/
 sudo sh cuda_11.5.1_495.29.05_linux.run --silent --no-drm --no-opengl-libs --toolkit --override
 
 ```
+
+------
+
+Note that for newer Cuda versions you can also have a look at the instructions at the Nvidia download page.
+
+Here for example for Rocky Linux: https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Rocky&target_version=8&target_type=rpm_network
