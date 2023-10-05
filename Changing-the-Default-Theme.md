@@ -39,7 +39,7 @@ If you just have python 3 installed:
 
 `python3 blender_theme_as_c.py userpref.blend`
 
-**6. Compile, remove user preferences to test, then test to confirm changes**
+**6. Compile Bforartists, remove user preferences to test, then test build to confirm changes**
 
 ### Notes from instruction in file:
 ```
