@@ -5,18 +5,19 @@ The theming is _not _stored in the `startup.blend`. But needs to be recreated fr
 WARNING: Do _not_ edit the theme files nor merge to the theme files by hand. Always re-generate. 
 
 ## Steps
-**1. Save the theme to disk from the theme Editor in the User Preferences. **
+**1. Save the theme to disk from the theme Editor in the User Preferences.**
+
 The Add Preset button does this then saves it in to the user preferences folder. 
 
 **2. Grab the `*.xml` from the appdata folder in the preferences folder, and replace the one in the repository at `\scripts\presets\interface_theme` with the new one.**
 
-**3. To change the factory presets you need to save a userpref.blend, copy it into the repository at `\tools\utils`**
+**3. To change the factory presets you need to save a `userpref.blend,` copy it into the repository at `\tools\utils`.**
 
-**3. Then open the `blender_theme_as_c.py` file, and follow the instructions there. **
+**4. Then open the `blender_theme_as_c.py` file, and follow the instructions there.**
 
 This script recreates the `userdef_default_theme.c` in the `\release\datafiles\userdef`.
 
-**4. Run Script to compile the new theme**
+**5. Run Script to compile the new theme**
 
 Open terminal, and navigate to the utils folder, then run script from terminal.
 
@@ -27,7 +28,8 @@ Windows does not auto detect the required python version. So with windows the us
 If you just have python 3 installed:
 
 `python blender_theme_as_c.py userpref.blend`
-		
+
+**6. Compile, remove user preferences to test, then test to confirm changes**
 
 ### Notes from instruction in file:
 ```
