@@ -9,19 +9,23 @@ WARNING: Do _not_ edit the theme files nor merge to the theme files by hand. Alw
 
 The Add Preset button does this then saves it in to the user preferences folder. 
 
-**2. Grab the `*.xml` from the appdata folder in the preferences folder, and replace the one in the repository at `\scripts\presets\interface_theme` with the new one.**
+**2. Copy the theme file to the repository**
 
-**3. To change the factory presets you need to save a `userpref.blend,` copy it into the repository at `\tools\utils`.**
+Grab the `*.xml` from the appdata folder in the preferences folder, and replace the one in the repository at `\scripts\presets\interface_theme` with the new one.
+
+**3. Save the `userpref.blend` and copy to repository**
+
+To change the factory presets you need to save a `userpref.blend,` copy it into the repository at `\tools\utils` to later compile the theme into the repository.**
 
 **4. Then open the `blender_theme_as_c.py` file, and follow the instructions there.**
 
-This script recreates the `userdef_default_theme.c` in the `\release\datafiles\userdef`.
+This script recreates the `userdef_default_theme.c` in the `\release\datafiles\userdef` for factory resets of the theme.
 
 **5. Run Script to compile the new theme**
 
 Open terminal, and navigate to the utils folder, then run script from terminal.
 
-Windows does not auto detect the required python version. So with windows the useage in the console is as follow:
+Note: Windows does not auto detect the required python version. So with windows the useage in the console is as follow:
 
 `py -3 blender_theme_as_c.py userpref.blend`
 
