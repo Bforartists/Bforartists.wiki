@@ -25,13 +25,19 @@ This script recreates the `userdef_default_theme.c` in the `\release\datafiles\u
 
 Open terminal, and navigate to the utils folder, then run script from terminal.
 
-Note: Windows does not auto detect the required python version. So with windows the useage in the console is as follow:
+Note: Windows does not auto detect the required python version. So with windows the useage in the console bellow.
+
+**Windows:**
 
 `py -3 blender_theme_as_c.py userpref.blend`
 
 If you just have python 3 installed:
 
 `python blender_theme_as_c.py userpref.blend`
+
+**Linux:**
+
+`python3 blender_theme_as_c.py userpref.blend`
 
 **6. Compile, remove user preferences to test, then test to confirm changes**
 
