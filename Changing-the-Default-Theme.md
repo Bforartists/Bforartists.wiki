@@ -15,11 +15,11 @@ Grab the `*.xml` from the appdata folder in the preferences folder, and replace 
 
 **3. Save the `userpref.blend` and copy to repository**
 
-To change the factory presets you need to save a `userpref.blend,` copy it into the repository at `\tools\utils` to later compile the theme into the repository.**
+To change the built-in factory presets you need to save a `userpref.blend,` then copy it into the repository at `\tools\utils` to later compile the theme into the repository.
 
 **4. Then open the `blender_theme_as_c.py` file, and follow the instructions there.**
 
-This script recreates the `userdef_default_theme.c` in the `\release\datafiles\userdef` for factory resets of the theme.
+This script recreates the `userdef_default_theme.c` in the `\release\datafiles\userdef` from the copied `userpref.blend` for factory resets of the theme.
 
 **5. Run Script to compile the new theme**
 
