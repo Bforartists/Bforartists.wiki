@@ -24,3 +24,17 @@ Install the ROCm HIP SDK
 ```
 sudo yum install rocm-hip-sdk
 ```
+
+Make shared objects visible to linker
+```
+sudo tee --append /etc/ld.so.conf.d/rocm.conf <<EOF
+/opt/rocm/lib
+/opt/rocm/lib64
+EOF
+sudo ldconfig
+```
+
+Add binaries to system path
+```
+export PATH=$PATH:/opt/rocm-5.3.2/bin
+```
