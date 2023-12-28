@@ -1,5 +1,10 @@
 Based on: https://rocm.docs.amd.com/en/docs-5.3.2/deploy/linux/index.html
 
+Install wget if not installed
+```sh
+sudo dnf install wget
+```
+
 Add the "EPEL" repository
 ```sh
 wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm
