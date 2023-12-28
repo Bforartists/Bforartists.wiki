@@ -5,12 +5,6 @@ Install wget if not installed
 sudo dnf install wget
 ```
 
-Add the "EPEL" repository
-```sh
-wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm
-sudo rpm -ivh epel-release-latest-9.noarch.rpm
-```
-
 Enable the "CRB" repository
 ```sh
 sudo crb enable
