@@ -17,7 +17,6 @@ priority=50
 gpgcheck=1
 gpgkey=https://repo.radeon.com/rocm/rocm.gpg.key
 EOF
-done
 sudo yum clean all
 ```
 
