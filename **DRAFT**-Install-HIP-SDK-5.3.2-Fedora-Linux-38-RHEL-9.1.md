@@ -34,7 +34,7 @@ EOF
 sudo ldconfig
 ```
 
-Add binaries to system path
+Add binaries to user path permanently
 ```sh
-export PATH=$PATH:/opt/rocm-5.3.2/bin
+echo "export PATH=\$PATH:/opt/rocm-5.3.2/bin" >> ~/.bash_profile
 ```
