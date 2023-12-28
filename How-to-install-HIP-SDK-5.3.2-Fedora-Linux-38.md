@@ -1,10 +1,5 @@
 Based on: https://rocm.docs.amd.com/en/docs-5.3.2/deploy/linux/index.html
 
-Install kernel headers and development packages if not already installed
-```sh
-sudo dnf install kernel-headers kernel-devel
-```
-
 Add the ROCm stack repository
 ```sh
 ver=5.3.2
