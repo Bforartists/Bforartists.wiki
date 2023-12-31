@@ -19,7 +19,8 @@ sudo amdgpu-install --usecase=rocm --no-dkms
 note that --no-dkms option in the 3rd command skips installation of GPU drivers, GPU drivers should not be needed to compile,
 also not installing GPU drivers is best when you are compiling in a docker container or a virtual machine, cloud or if you don't have an AMD GPU, or don't want to replace your drivers
 
-# Rocky 8, based on: https://rocm.docs.amd.com/en/docs-5.3.2/deploy/linux/index.html
+# Rocky 8
+based on: https://rocm.docs.amd.com/en/docs-5.3.2/deploy/linux/index.html
 
 Install wget if not already installed
 ```bash
