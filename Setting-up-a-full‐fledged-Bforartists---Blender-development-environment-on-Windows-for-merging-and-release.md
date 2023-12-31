@@ -28,21 +28,33 @@ other shell, the instructions below may not work otherwise.*
 
 ### Download Sources and Libraries
 
-Create a folder to store your copy of the Blender source code. This
-guide will assume your chosen folder is `C:\bfa_git`.
+Create a folder to store your copy of the Bforartists and Blender source code. This
+guide will assume your chosen folder is `C:\bfa_blender_git`.
 
-Download the Blender source code:
+Download the Bforartists source code:
 ```cmd
-cd C:\bfa_git
+cd C:\bfa_git_blender
+mkdir bfa_git
+cd bfa_git
 git clone https://github.com/Bforartists/Bforartists.git
 ```
 
-Download the Blender libraries:
+Download the Blender source code:
 ```cmd
-cd C:\bfa_git\Bforartists
+cd C:\bfa_git_blender
+mkdir blender_git
+cd blender_git
+git clone https://projects.blender.org/blender/blender.git
+```
+
+Download the pre-compiled libraries:
+```cmd
+cd C:\bfa_git_blender\blender_git\blender
 make update
 ```
 
 make will automatically detect the libraries you need and offer to
 download them for you. Do note that this set of libraries is several
 gigabytes large and may take a while to download.
+
+
