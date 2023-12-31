@@ -20,7 +20,7 @@
 5.  Save your work and reboot your computer for good measure
 
 if you want to use cmd instead here's the command
-```bat
+```cmd
 cuda_11.4.1_471.41_win10.exe -s ^
 cudart_11.4 ^
 cuobjdump_11.4 ^
@@ -59,5 +59,47 @@ nsight_nvtx_11.4 ^
 nsight_systems_11.4 ^
 nsight_vse_11.4 ^
 visual_studio_integration_11.4 ^
+occupancy_calculator_11.4
+```
+or PowerShell
+```pwsh
+cuda_11.4.1_471.41_win10.exe -s `
+cudart_11.4 `
+cuobjdump_11.4 `
+cupti_11.4 `
+cuxxfilt_11.4 `
+demo_suite_11.4 `
+documentation_11.4 `
+memcheck_11.4 `
+nvcc_11.4 `
+nvdisasm_11.4 `
+nvml_dev_11.4 `
+nvprof_11.4 `
+nvprune_11.4 `
+nvrtc_11.4 `
+nvrtc_dev_11.4 `
+nvtx_11.4 `
+visual_profiler_11.4 `
+sanitizer_11.4 `
+thrust_11.4 `
+cublas_11.4 `
+cublas_dev_11.4 `
+cufft_11.4 `
+cufft_dev_11.4 `
+curand_11.4 `
+curand_dev_11.4 `
+cusolver_11.4 `
+cusolver_dev_11.4 `
+cusparse_11.4 `
+cusparse_dev_11.4 `
+npp_11.4 `
+npp_dev_11.4 `
+nvjpeg_11.4 `
+nvjpeg_dev_11.4 `
+nsight_compute_11.4 `
+nsight_nvtx_11.4 `
+nsight_systems_11.4 `
+nsight_vse_11.4 `
+visual_studio_integration_11.4 `
 occupancy_calculator_11.4
 ```
