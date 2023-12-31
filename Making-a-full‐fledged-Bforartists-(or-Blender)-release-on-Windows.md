@@ -5,18 +5,18 @@ Some of the content here is from
 
 Subversion, Git, CMake and Visual Studio **must all be installed**.
 
--   Install [Visual Studio 2019 or 2022 Community
-    Edition](https://visualstudio.microsoft.com) (free, be sure to
-    install the \'Desktop Development with C++\' workload)
--   Install a Subversion client, such as
-    [TortoiseSVN](https://tortoisesvn.net/downloads.html)
-    -   In the installer, enable **Command Line Client Tools**.
--   Install [Git for Windows](https://gitforwindows.org/)
-    -   In the installer, choose to **add Git to your PATH** to ensure
-        \`make update\` can correctly function.
--   Install [CMake](https://cmake.org)
-    -   In the installer set the system path option to **Add CMake to
-        the system PATH for all users**.
+- Install [Visual Studio 2019 or 2022 Community
+  Edition](https://visualstudio.microsoft.com) (free, be sure to install
+  the 'Desktop Development with C++' workload)
+- Install a Subversion client, such as
+  [TortoiseSVN](https://tortoisesvn.net/downloads.html)
+  - In the installer, enable **Command Line Client Tools**.
+- Install [Git for Windows](https://gitforwindows.org/)
+  - In the installer, choose to **add Git to your PATH** to ensure
+    \`make update\` can correctly function.
+- Install [CMake](https://cmake.org)
+  - In the installer set the system path option to **Add CMake to the
+    system PATH for all users**.
 
 ### Starting the command prompt
 
@@ -32,14 +32,16 @@ Create a folder to store your copy of the Blender source code. This
 guide will assume your chosen folder is `C:\bfa_git`.
 
 Download the Blender source code:
-
-    cd C:\bfa_git
-    git clone https://github.com/Bforartists/Bforartists.git
+```cmd
+cd C:\bfa_git
+git clone https://github.com/Bforartists/Bforartists.git
+```
 
 Download the Blender libraries:
-
-    cd C:\bfa_git\Bforartists
-    make update
+```cmd
+cd C:\bfa_git\Bforartists
+make update
+```
 
 make will automatically detect the libraries you need and offer to
 download them for you. Do note that this set of libraries is several
