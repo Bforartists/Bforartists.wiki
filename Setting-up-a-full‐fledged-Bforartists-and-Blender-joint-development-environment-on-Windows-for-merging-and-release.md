@@ -76,5 +76,4 @@ mklink /D C:\bfa_blender_git\bfa_git\lib C:\bfa_blender_git\blender_git\lib
 ```
 you can also use a graphical tool called LinkShellExtension, install it from [here](https://schinagl.priv.at/nt/hardlinkshellext/HardLinkShellExt_X64.exe) then follow [instructions](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html#usinglinkshellextension), **make sure to choose the "Symbolic Link" option from the "Drop As" menu that is show in the instructions**, other options might work but I have not tested them.
 
- 
-
+# TODO
