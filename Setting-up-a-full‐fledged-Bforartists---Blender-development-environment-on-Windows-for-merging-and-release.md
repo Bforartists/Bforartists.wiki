@@ -57,4 +57,5 @@ make will automatically detect the libraries you need and offer to
 download them for you. Do note that this set of libraries is several
 gigabytes large and may take a while to download.
 
+Download the Link Shell Extension program: https://schinagl.priv.at/nt/hardlinkshellext/HardLinkShellExt_X64.exe
 
