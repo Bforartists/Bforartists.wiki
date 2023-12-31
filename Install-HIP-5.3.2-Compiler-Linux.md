@@ -33,6 +33,11 @@ wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm
 sudo rpm -ivh epel-release-latest-8.noarch.rpm
 ```
 
+Install the dnf config-manager plugin, needed for the next step
+```bash
+sudo dnf install 'dnf-command(config-manager)'
+```
+
 Enable the "CRB" repository
 ```bash
 sudo crb enable
