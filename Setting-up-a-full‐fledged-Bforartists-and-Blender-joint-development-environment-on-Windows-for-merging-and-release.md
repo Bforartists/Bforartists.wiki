@@ -18,6 +18,8 @@ Subversion, Git, CMake and Visual Studio **must all be installed**.
   - In the installer set the system path option to **Add CMake to the
     system PATH for all users**.
 
+___
+
 ### Starting the command prompt
 
 Then open the command prompt window by hitting the Windows key+R, and
@@ -25,6 +27,8 @@ then typing cmd.exe
 
 *It is important that you use **cmd.exe** and not powershell or any
 other shell, the instructions below may not work otherwise.*
+
+___
 
 ### Download Sources and Libraries
 
@@ -56,6 +60,8 @@ make update
 the `make` command will automatically detect the libraries you need and offer to
 download them for you. Do note that this set of libraries is several
 gigabytes large and may take a while to download.
+
+___
 
 ### Syncing pre-compiled libraries between `blender_git` and `bfa_git` folders
 
