@@ -1,3 +1,5 @@
+NOTE: if you want to automate these commands you might need to adjust them (for example adding -y to automatically accept prompts)
+
 # Ubuntu
 Based on: https://rocm.docs.amd.com/en/docs-5.3.2/deploy/linux/installer/install.html
 ## Ubuntu 20.04
