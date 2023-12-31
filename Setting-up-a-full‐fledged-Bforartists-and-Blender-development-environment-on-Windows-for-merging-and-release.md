@@ -53,7 +53,7 @@ cd C:\bfa_git_blender\blender_git\blender
 make update
 ```
 
-make will automatically detect the libraries you need and offer to
+the `make` command will automatically detect the libraries you need and offer to
 download them for you. Do note that this set of libraries is several
 gigabytes large and may take a while to download.
 
