@@ -57,6 +57,14 @@ make will automatically detect the libraries you need and offer to
 download them for you. Do note that this set of libraries is several
 gigabytes large and may take a while to download.
 
-### Syncing pre-compiled libraries between blender_git and bfa_git folders
-Download the Link Shell Extension program: https://schinagl.priv.at/nt/hardlinkshellext/HardLinkShellExt_X64.exe
+### Syncing pre-compiled libraries between `blender_git` and `bfa_git` folders
+
+Open **cmd.exe** as **Administrator**
+execute the following command
+```cmd
+mklink /D C:\bfa_blender_git\bfa_git\lib C:\bfa_blender_git\blender_git\lib
+```
+you can also use a graphical tool called LinkShellExtension, install it from [here](https://schinagl.priv.at/nt/hardlinkshellext/HardLinkShellExt_X64.exe) then follow [instructions](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html#usinglinkshellextension), **make sure to choose the "Symbolic Link" option from the "Drop As" menu that is show in the instructions**, other options might work but I have not tested them.
+
+ 
 
