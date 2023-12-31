@@ -19,30 +19,54 @@ sudo amdgpu-install --usecase=rocm --no-dkms
 note that --no-dkms option in the 3rd command skips installation of GPU drivers, GPU drivers should not be needed to compile,
 also not installing GPU drivers is best when you are compiling in a docker container or a virtual machine, cloud or if you don't have an AMD GPU, or don't want to replace your drivers
 
-# Rocky 8
-```
-sudo yum install kernel-headers-`uname -r` kernel-devel-`uname -r`
-sudo yum install epel-release
-sudo nano /etc/yum.repos.d/rocm.repo
-```
-* paste this text into the file
-```
-[rocm]
-name=rocm
-baseurl=https://repo.radeon.com/rocm/rhel8/5.3.2/main/
-enabled=1
-gpgcheck=1
-gpgkey=https://repo.radeon.com/rocm/rocm.gpg.key
-```
-* save and exit the file using Ctrl+S followed by Ctrl+X
-```
-sudo yum clean all
-sudo yum -y --enablerepo=powertools install rocm-hip-sdk
-```
-lock version for all installed rocm packages so that dnf and yum won't complain when updating
-```
-sudo dnf install python3-dnf-plugin-versionlock
-sudo dnf versionlock add rocm*
+# Rocky 8, based on: https://rocm.docs.amd.com/en/docs-5.3.2/deploy/linux/index.html
+
+Install wget if not already installed
+```bash
+sudo dnf install wget
 ```
 
-More Details: https://docs.amd.com/bundle/ROCm-Installation-Guide-v5.3.2/page/How_to_Install_ROCm.html
+Add the "EPEL" repository
+```bash
+wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm
+sudo rpm -ivh epel-release-latest-8.noarch.rpm
+```
+
+Enable the "CRB" repository
+```bash
+sudo crb enable
+```
+
+Add the ROCm stack repository
+```bash
+ver=5.3.2
+sudo tee --append /etc/yum.repos.d/rocm.repo <<EOF
+[ROCm-$ver]
+name=ROCm$ver
+baseurl=https://repo.radeon.com/rocm/rhel8/$ver/main
+enabled=1
+priority=50
+gpgcheck=1
+gpgkey=https://repo.radeon.com/rocm/rocm.gpg.key
+EOF
+sudo yum clean all
+```
+
+Install the ROCm HIP SDK
+```bash
+sudo yum install rocm-hip-sdk
+```
+
+Make shared objects visible to linker
+```bash
+sudo tee --append /etc/ld.so.conf.d/rocm.conf <<EOF
+/opt/rocm/lib
+/opt/rocm/lib64
+EOF
+sudo ldconfig
+```
+
+Add binaries to user path permanently
+```bash
+echo "export PATH=\$PATH:/opt/rocm-5.3.2/bin" >> ~/.bash_profile
+```
