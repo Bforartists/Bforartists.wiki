@@ -18,3 +18,9 @@
 
 4.  Continue and finish installation
 5.  Save your work and reboot your computer for good measure
+
+if you want to use cmd instead here's the command
+```cmd
+
+
+```
