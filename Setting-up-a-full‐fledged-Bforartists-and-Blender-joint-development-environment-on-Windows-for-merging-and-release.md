@@ -1,5 +1,9 @@
+If you are developing Bforartists, chances are, you also have Blender source code (for checking bug in Blender master, merging `addons`, `addons_contrib`, `locale` and `tools` folder, etc...), so this guide shows you how to setup a "joint" development environment to reduce storage and internet bandwidth usage
+
 Some of the content here is from
 <https://wiki.blender.org/w/index.php?title=Building_Blender/Windows&oldid=37691>
+
+___
 
 ### Install Development Tools
 
