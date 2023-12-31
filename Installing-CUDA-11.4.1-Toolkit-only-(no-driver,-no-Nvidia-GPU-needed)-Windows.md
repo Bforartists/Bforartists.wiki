@@ -20,7 +20,7 @@
 5.  Save your work and reboot your computer for good measure
 
 if you want to use cmd instead here's the command
-```cmd
+```bat
 cuda_11.4.1_471.41_win10.exe -s ^
 cudart_11.4 ^
 cuobjdump_11.4 ^
