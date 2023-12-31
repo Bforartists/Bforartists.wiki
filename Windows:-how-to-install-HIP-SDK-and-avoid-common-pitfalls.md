@@ -7,3 +7,7 @@
    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
    Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
    ```
+5. Install perl
+   ```pwsh
+   scoop install perl
+   ```
