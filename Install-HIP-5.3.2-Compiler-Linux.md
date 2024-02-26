@@ -1,3 +1,8 @@
+# Official instructions from AMD:
+https://rocm.docs.amd.com/projects/install-on-linux/en/latest/tutorial/quick-start.html
+
+# Our old instructions (for archival purposes):
+
 NOTE: if you want to automate these commands you might need to adjust them (for example adding -y to automatically accept prompts)
 
 # Ubuntu
