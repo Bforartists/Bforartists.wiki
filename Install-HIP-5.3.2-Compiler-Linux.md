@@ -1,4 +1,5 @@
 # Official instructions from AMD:
+(to avoid installing the gpu driver, skip installing the `amdgpu-dkms` package if using package manger, or skip the "graphics" usecase when using the amdgpu script.)
 https://rocm.docs.amd.com/projects/install-on-linux/en/latest/tutorial/quick-start.html
 
 # Our old instructions (for archival purposes):
