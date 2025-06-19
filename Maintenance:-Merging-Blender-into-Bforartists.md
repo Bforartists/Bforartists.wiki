@@ -20,6 +20,7 @@ This guide will assume your chosen folder is `C:\[Working Folder]\`
 #### **1.3.  Update the Bforartists libraries**
 
 Downloads a safe local backup of the Blender repository to make sure you can compile before you try to merge it into your system. It's a safe practice.
+
 `cd "cd C:\[Repository Path]\Bforartists"`
 `.\make update`
 
@@ -29,12 +30,14 @@ Alternatively, sometimes the submodules checkout to a headless branch, so checko
 `git submodule foreach git pull --rebase origin main`
 
 Get latest branches and download the timeline
+
 `git fetch --all`
 `git pull --rebase`
 
 #### **1.4.  Get all the LFS files**
 
 In general this is done through the `make update`, but has been known to fail on earlier versions of Blender.
+
 `git lfs checkout`
 `git lfs fetch --all`
 
@@ -44,6 +47,7 @@ In general this is done through the `make update`, but has been known to fail on
 `make release`
 
 Or do  a lite compile (disables most dependencies and gets mostly GUI going)
+
 `make lite`
 
 Then open, hopefully nothing was wrong. If opening, you succeeded!
@@ -60,22 +64,26 @@ This guide will assume your chosen folder is `C:\[Repository Path]\`
 `git clone` [https://projects.blender.org/blender/blender.git](https://projects.blender.org/blender/blender.git)`
 
 #### **2.3.  Download the Blender libraries**
+
 `cd C:\[Repository Path]\Blender`
 `.\make update`
 
 Make Update will automatically detect the libraries you need and offer to download them for you. Do note this set of libraries is several gigabytes large and may take a while to download.
 
 Get latest branches and download:
+
 `git fetch --all`
 `git pull --rebase`
 
 #### **2.4.  Get all the LFS files**
 
 In general this is done through a `make udpate`, but has been known to fail on earlier versions of Bforartists.
+
 `git lfs checkout`
 `git lfs fetch --all`
 
 #### **2.5.  Compile to test**
+
 `make debug`
 `make release`
 
@@ -89,12 +97,15 @@ Or do  a lite compile (disables most dependencies and gets mostly GUI going)
 *This clone is where you do your merge work, it's another copy of the repository, but the addition is you can pull both Blender repo and your Origin repo to merge both remotes directly to the same "folder". This also helps contain the merge work without altering a working clone of both Blender and Bforartists - meaning you can always "revert" from the backups in case of an emergency (which happens).*
 
 Download the Bforartists source code to a folder called sync_blender_main:
+
 `git clone` [https://github.com/Bforartists/Bforartists.git](https://github.com/Bforartists/Bforartists.git)
 
 Get Bforartists branches:
+
 `git fetch origin`
 
 Now checkout the branch to have it stored locally to checkout to easily.
+
 `git checkout -b master remotes/origin/master`
 
 #### **2.  Add the Blender remote repository to "sync_blender_master"**
@@ -102,17 +113,21 @@ Now checkout the branch to have it stored locally to checkout to easily.
 *Now let's add blender to this repository, so you now have both Blender and the Bforartist origin.*
 
 Make sure Blender is also added as a remote
+
 `cd "C:\[Repository Path]\sync_blender_main"`
 
 Add the  Blender remote with https.
+
 `git remote add blender` [https://projects.blender.org/blender/blender.git](https://projects.blender.org/blender/blender.git)`
 
 **Note:** If you do have an SSH key from Blender and/or want to merge from your branch of Blender, and do plan to commit to Blender directly also, you could need these remote instructions: [https://devtalk.blender.org/t/blender-projects-is-moving-its-git-ssh-domain-to-git-blender-org/41098](https://devtalk.blender.org/t/blender-projects-is-moving-its-git-ssh-domain-to-git-blender-org/41098)`
 
 Now get all Blender branches and checkout the main:
+
 `git fetch blender`
 
 Now checkout the branch to have it stored locally to checkout to easily.
+
 `git checkout -b main remotes/blender/main`
 
 **Tip:** TortoiseGit (Windows) give you a gui to do this easily with the checkout command. Search for the remote branch, and then it will do it for you.
@@ -122,13 +137,16 @@ Now checkout the branch to have it stored locally to checkout to easily.
 Fetch all LFS files from all remotes. This will fetch what's available from Blender and Bforartists.
 
 If you fetch all LFS remotes, it might say things are missing, but worth a try. This is due to LFS not populating to older branches.`
+
 `git lfs fetch --all`
 
 Alternatively, fetch from individual remotes.
+
 `git lfs fetch blender`
 `git lfs fetch origin`
 
 Then checkout the LFS files from both the origin and blender remotes
+
 `git lfs checkout blender`
 `git lfs checkout origin`
 
@@ -139,23 +157,29 @@ Then checkout the LFS files from both the origin and blender remotes
 From tests, the dual remote may complain of missing LFS files, so let's momentarily skip smudge conflict issues and pull from Blender and/or Bforartists again.
 
 Switch to the branch from the remote that is having a hard time (like main from blender or master from origin)
+
 `git checkout main`
 
 Install the ability to skip conflicts. 
+
 `git lfs install --skip-smudge`
 
 Then download the LFS again.
+
 `git lfs pull`
 
 Now revert the --skip-smudge and get LFS back to normal.
+
 `git lfs install --force`
 
 #### **5.  Check if LFS is all fine**
 
 This will do a general check, if it says it's ok, move on.
+
 `git lfs fsck`
 
 If you want to see the pointers and files of the new LFS library, run this:
+
 `git lfs ls-files`
 
 Another manual check is seeing if the splashscreen is Bforartists under `/release/datafiles`
@@ -175,10 +199,12 @@ If `.\make update` wasn't done earlier, this will ask to confirm downloading eve
 `git submodule foreach git pull --rebase origin main`
 
 Compile to test:
+
 `./make debug`
 `./make release` *(long, GPU reliant, don't bother but helps)*
 
 Or do  a lite compile (disables most dependencies and gets mostly GUI going):
+
 `./make lite`
 
 #### **7.  Pull and Update Blender Main**
@@ -201,13 +227,16 @@ If `.\make update` wasn't done earlier, this will ask to confirm downloading eve
 
 #### **9.  Compile and test**
 Checkout to the two remote trunks to test compile:
+
 `git checkout main` / `git checkout master`
 
 Compile each to test:
+
 `./make debug` *(sufficiently fast and feature complete for testing)*
 `./make release` *(long, GPU reliant, don't bother but helps)*
 
 Or do  a lite compile (disables most dependencies and gets mostly GUI going):
+
 `./make lite`
 
 If the compile completed, and the build launches in the /bin/ folder, then you're ready to rumble! 
@@ -232,21 +261,26 @@ Comparing the original Blender repository and the Blender Copy repository from a
 
 ### **1.  Fetch latest changes from both remotes…**
 Assuming you have the origin (Bforartists) remote and the Blender remote, fetch from all origin.
+
 `git fetch --all`
 
 Or alternatively work with remotes in a sectorized way
+
 `git fetch origin`
 `git fetch blender`
 
 ### **2.  Reset and clean the master branch.**
 Switch to the origin main trunk branch:
+
 `git checkout master`
 
 Hard reset and clean
+
 `git reset --hard`
 `git clean -fd`
 
 Check if all is well.
+
 `git status`
 
 ### **3.  Update master**
@@ -256,23 +290,28 @@ This will then switch the branch to the origin master, cleanes and pulls the sub
 This assumes you have a local branch from the `remotes/origin/master`
 
 If you are not in the master branch, switch to it.
+
 `git checkout master`
 
 Cleanup the lib folder, make sure you pulled the latest from main.
+
 `git submodule foreach --recursive git checkout main`
 `git submodule foreach --recursive git reset --hard`
 `git submodule foreach --recursive git clean -fd`
 `git submodule foreach git pull --rebase origin main`
 
 Update, then pull rebase.
+
 `.\make update`
 
 Now pull with --rebase, this will make sure the Bforartists commit log timeline is linear and flat and stored with the merge.
+
 `git pull origin master --rebase`
 
 ### **4.  Switch to working branch**
 
 We are going to use one called sync_blender_main, or any new branch made from the master.
+
 `git checkout sync_blender_main`
 
 Alternatively, checkout the master, then make a new branch called "`merge-week##`"
@@ -280,6 +319,7 @@ Alternatively, checkout the master, then make a new branch called "`merge-week##
 ### **5.  Merge master to the working branch.**
 
 Now merge. 
+
 `git merge master`
 
 Then solve any merge conflicts, though there should not be a case.
@@ -302,12 +342,14 @@ Then solve any merge conflicts, though there should not be a case.
 - **Now you can commit and push to the remote for a merge without a problem!** 
 
 #### 6.3 - If you haven't already, make sure you have checkout out both LFS remotes, with Blender first, then Bforartists.
+
 `git lfs checkout blender`
 `git lfs checkout origin`
 
 **Note:** Take note, this will take some time per batch to checkout.
 
 Then make sure they are up to date
+
 `git lfs fetch --all blender`
 `git lfs fetch --all origin`
 
@@ -315,11 +357,13 @@ Then make sure they are up to date
 
 #### 6.4 - Then download LFS. 
 These may already be downloaded when you make update per branch, but this is a force manual download of LFS
+
 `git lfs pull blender`
 `git lfs pull origin`
 
 #### 6.5 - **(optional) Biased LFS Checkouts with Powershell:**
 If you want a biased checkout, and you are on Windows with Powershell, you can run these commands to assist on making sure you're pulling the right files and biases.
+
 ```
 # Checkout *.SVG files with bias for Bforartists
 ``$svgFiles = (git ls-files -z "*.svg") -split "`0" | Where-Object { $_ -ne "" }``
@@ -372,30 +416,38 @@ If you want a biased checkout, and you are on Windows with Powershell, you can r
 Optional: This is for troubleshooting LFS (adding a new file) when they are missing from the cached trackers, but exist locally (like you added an untracked file)
 
 1.  Track the file with LFS
+
 `git lfs track "[/pathtofile/filename.extension]"`
 
 2.  If it's not detected by LFS from the .gitattributes file, then add that file to the git attributes
+
 `git add .gitattributes release/datafiles/filename.extension`
 
 3.  Commit the file
+
 `git commit -m "Track filename.extensionwith Git LFS"`
 
 #### **6.7  Check if LFS is all fine**
 This will do a general check, if it says it's ok, move on.
+
 `git lfs fsck`
 
 If you want to see the pointers and files of the new LFS library, run this:
+
 `git lfs ls-files`
 
 #### **6.8  Now add the pending new files LFS from blender to the origin**
 This will globally add all new files, typically pulled by the `make udpate` or `git lfs pull` commands. 
+
 `git add .`
 
 #### **6.4.  Push the LFS changes to the remote origin relevant branches**
 First push LFS to branch to make sure all is ok in that branch:
+
 `git lfs push --all origin sync_blender_main`
 
 If that has succeeded, now populate the remote origin master repository with the LFS:
+
 `git lfs push --all origin master`
 
 ## D.  Update Blender and merge it to the working branch
@@ -403,23 +455,28 @@ If that has succeeded, now populate the remote origin master repository with the
 ###  7.1 Now repeat the process we did with the Master but with the Blender main branch from our second "blender" remote.
 
 This assumes you have a local branch named "main" from the `remotes/blender/main`
+
 `git checkout main`
 
 Hard reset sub-modules and clean them up (optional):
+
 `git submodule foreach --recursive git checkout main`
 `git submodule foreach --recursive git reset --hard`
 `git submodule foreach --recursive git clean -fd`
 `git submodule foreach git pull --rebase origin main`
 
 Download:
+
 `.\make update`
 `git pull blender main --rebase`
 
 #### 7.2.  Switch to working branch to get ready to merge
+
 `git checkout sync_blender_main`
 
 #### 7.3.  Merge origin main into the working branch.
 This will moan of conflict issues. Don't fret. 
+
 `git merge main`
 
 **Tip:** Use Tortoise Git to see a list of conflicts, or use VSCode to see conflict to then have a short-hand access of files to resolve.
@@ -530,6 +587,7 @@ Congratulations, you have successfully done a merge! Now you will be ready to pu
 
 #### **10.1  Push your commits with the merge and resolutions and biased resolution of LFS**
 Provided you merged and pushed the LFS files with a Bforartists bias to the origin remote, you will be able to push. 
+
 `git push origin sync_blender_main`
 
 #### **10.2 -  Pull the merge branch to `master` on Github**
