@@ -2,6 +2,8 @@ Regarding the merge, every programmer with some experience with Git should be ab
 
 ![ONENOTE_tAKO5R6DGD](https://github.com/user-attachments/assets/47e48f59-af25-4436-9298-03b27bf01244)
 
+**Note:** This tutorial uses git command line commands, but with a Windows Powershell bias and mention of Meld and Tortoise Git. You may need to "translate" for other platforms. 
+
 # Preliminary Setup
 
 ## Chapter 1 - Create Backup clones of both Blender and Bforartists
