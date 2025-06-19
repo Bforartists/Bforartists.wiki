@@ -14,24 +14,27 @@ This guide will assume your chosen folder is `C:\[Working Folder]\`
 
 #### **1.2.  Download the Bforartists source code to a folder called Bforartists:**
 
-    cd C:\[Working Folder]\
-    Git clone [https://github.com/Bforartists/Bforartists.git](https://github.com/Bforartists/Bforartists.git)
+    `cd C:\[Working Folder]\`
+    `Git clone` [https://github.com/Bforartists/Bforartists.git](https://github.com/Bforartists/Bforartists.git)
 
 #### **1.3.  Update the Bforartists libraries**
 
 Downloads a safe local backup of the Blender repository to make sure you can compile before you try to merge it into your system. It's a safe practice.
 
 `cd "cd C:\[Repository Path]\Bforartists"`
+
 `.\make update`
 
 Alternatively, sometimes the submodules checkout to a headless branch, so checkout the main branch of the submodules and pull.
 
 `git submodule foreach --recursive git checkout main`
+
 `git submodule foreach git pull --rebase origin main`
 
 Get latest branches and download the timeline
 
 `git fetch --all`
+
 `git pull --rebase`
 
 #### **1.4.  Get all the LFS files**
@@ -39,11 +42,13 @@ Get latest branches and download the timeline
 In general this is done through the `make update`, but has been known to fail on earlier versions of Blender.
 
 `git lfs checkout`
+
 `git lfs fetch --all`
 
 #### **1.5.  Compile to test**
 
 `make debug`
+
 `make release`
 
 Or do  a lite compile (disables most dependencies and gets mostly GUI going)
@@ -61,11 +66,13 @@ This guide will assume your chosen folder is `C:\[Repository Path]\`
 #### **2.2.  Download the Blender source code to a folder called Blender:**
 
 `cd C:\[Repository Path]\`
+
 `git clone` [https://projects.blender.org/blender/blender.git](https://projects.blender.org/blender/blender.git)`
 
 #### **2.3.  Download the Blender libraries**
 
 `cd C:\[Repository Path]\Blender`
+
 `.\make update`
 
 Make Update will automatically detect the libraries you need and offer to download them for you. Do note this set of libraries is several gigabytes large and may take a while to download.
@@ -73,6 +80,7 @@ Make Update will automatically detect the libraries you need and offer to downlo
 Get latest branches and download:
 
 `git fetch --all`
+
 `git pull --rebase`
 
 #### **2.4.  Get all the LFS files**
@@ -80,14 +88,17 @@ Get latest branches and download:
 In general this is done through a `make udpate`, but has been known to fail on earlier versions of Bforartists.
 
 `git lfs checkout`
+
 `git lfs fetch --all`
 
 #### **2.5.  Compile to test**
 
 `make debug`
+
 `make release`
 
 Or do  a lite compile (disables most dependencies and gets mostly GUI going)
+
 `make lite`
 
 # Chapter 2 - Prepare the working branch: sync_blender_main with both remotes`
@@ -143,11 +154,13 @@ If you fetch all LFS remotes, it might say things are missing, but worth a try. 
 Alternatively, fetch from individual remotes.
 
 `git lfs fetch blender`
+
 `git lfs fetch origin`
 
 Then checkout the LFS files from both the origin and blender remotes
 
 `git lfs checkout blender`
+
 `git lfs checkout origin`
 
 **Note:** *This may take a while.*
@@ -187,6 +200,7 @@ Another manual check is seeing if the splashscreen is Bforartists under `/releas
 #### **6.  Pull and Update Origin Master**
 
 `git checkout master`
+
 `.\make update`
 
 If `.\make update` wasn't done earlier, this will ask to confirm downloading everything, press Y and continue (wait).
@@ -201,6 +215,7 @@ If `.\make update` wasn't done earlier, this will ask to confirm downloading eve
 Compile to test:
 
 `./make debug`
+
 `./make release` *(long, GPU reliant, don't bother but helps)*
 
 Or do  a lite compile (disables most dependencies and gets mostly GUI going):
@@ -210,6 +225,7 @@ Or do  a lite compile (disables most dependencies and gets mostly GUI going):
 #### **7.  Pull and Update Blender Main**
 
 `git checkout main`
+
 `.\make update`
 
 If `.\make update` wasn't done earlier, this will ask to confirm downloading everything, press Y and continue (wait). But since we did it with the Blender remote, it might not be as intense. 
@@ -217,8 +233,11 @@ If `.\make update` wasn't done earlier, this will ask to confirm downloading eve
 **Tip:** Sometimes compiling break, mostly due to dirty submodules that like to get confused. A hard reset of the submodules can be useful for routine merges:
 
 `git submodule foreach --recursive git reset --hard`
+
 `git submodule foreach --recursive git clean -fd`
+
 `git submodule foreach --recursive git checkout main`
+
 `git submodule foreach git pull --rebase origin main`
 
 
@@ -233,6 +252,7 @@ Checkout to the two remote trunks to test compile:
 Compile each to test:
 
 `./make debug` *(sufficiently fast and feature complete for testing)*
+
 `./make release` *(long, GPU reliant, don't bother but helps)*
 
 Or do  a lite compile (disables most dependencies and gets mostly GUI going):
@@ -267,6 +287,7 @@ Assuming you have the origin (Bforartists) remote and the Blender remote, fetch 
 Or alternatively work with remotes in a sectorized way
 
 `git fetch origin`
+
 `git fetch blender`
 
 ### **2.  Reset and clean the master branch.**
@@ -277,6 +298,7 @@ Switch to the origin main trunk branch:
 Hard reset and clean
 
 `git reset --hard`
+
 `git clean -fd`
 
 Check if all is well.
@@ -296,8 +318,11 @@ If you are not in the master branch, switch to it.
 Cleanup the lib folder, make sure you pulled the latest from main.
 
 `git submodule foreach --recursive git checkout main`
+
 `git submodule foreach --recursive git reset --hard`
+
 `git submodule foreach --recursive git clean -fd`
+
 `git submodule foreach git pull --rebase origin main`
 
 Update, then pull rebase.
@@ -344,6 +369,7 @@ Then solve any merge conflicts, though there should not be a case.
 #### 6.3 - If you haven't already, make sure you have checkout out both LFS remotes, with Blender first, then Bforartists.
 
 `git lfs checkout blender`
+
 `git lfs checkout origin`
 
 **Note:** Take note, this will take some time per batch to checkout.
@@ -351,6 +377,7 @@ Then solve any merge conflicts, though there should not be a case.
 Then make sure they are up to date
 
 `git lfs fetch --all blender`
+
 `git lfs fetch --all origin`
 
 **Note:** If there are warnings from a Blender bias, that's ok, we added files.
@@ -359,6 +386,7 @@ Then make sure they are up to date
 These may already be downloaded when you make update per branch, but this is a force manual download of LFS
 
 `git lfs pull blender`
+
 `git lfs pull origin`
 
 #### 6.5 - **(optional) Biased LFS Checkouts with Powershell:**
@@ -461,13 +489,17 @@ This assumes you have a local branch named "main" from the `remotes/blender/main
 Hard reset sub-modules and clean them up (optional):
 
 `git submodule foreach --recursive git checkout main`
+
 `git submodule foreach --recursive git reset --hard`
+
 `git submodule foreach --recursive git clean -fd`
+
 `git submodule foreach git pull --rebase origin main`
 
 Download:
 
 `.\make update`
+
 `git pull blender main --rebase`
 
 #### 7.2.  Switch to working branch to get ready to merge
