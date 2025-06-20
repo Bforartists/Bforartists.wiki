@@ -1,43 +1,42 @@
-
 Regarding the merge, every programmer with some experience with Git should be able to do it - but it can be labour intensive and crucial for the survival of the fork. What is time consuming is to learn what code is important for Bforartist so that you don’t accidentally erase what is built already - it is recommended someone do a merge atleast once a week. 
 
 # Indice
 ### Preliminary Setup:
-- **Chapter 01 - Create Backup clones of both Blender and Bforartists**
-- 1. Clone and download the Bforartists Repository
-- 2. Clone and download the Blender Repository
-- **Chapter 02 -Prepare the working branch: sync_blender_main with both remotes**
-- 1. Download another Bforartists clone (or your repository) to a folder called "sync_blender_main"
-- 2. Add the Blender remote repository to "sync_blender_master"
-- 3. Get all the LFS files to the repo to be able to work
-- 4. If LFS is failing due to remote confusion, download the LFS files for Blender/Bforartists with --skip-smudge
-- 5. Check if LFS is all fine
-- 6. Pull and Update Origin Master
-- 7. Pull and Update Blender Main
-- 8. Delete the build solutions from Chapter 1 - you now should build from the "sync_blender_master"
-- 9. Compile and test
+- **[Chapter 1 - Create Backup clones of both Blender and Bforartists](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#chapter-1---create-backup-clones-of-both-blender-and-bforartists)**
+- [1. Clone and download the Bforartists Repository](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#chapter-1---create-backup-clones-of-both-blender-and-bforartists)
+- [2. Clone and download the Blender Repository](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#2--clone-and-download-the-blender-repository)
+- **[Chapter 2 - Prepare the working branch: sync_blender_main with both remotes](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#chapter-2---prepare-the-working-branch-sync_blender_main-with-both-remotes)**
+- [1. Download another Bforartists clone (or your repository) to a folder called "sync_blender_main"](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#1--download-another-bforartists-clone-or-your-repository-to-a-folder-called-sync_blender_main)
+- [2. Add the Blender remote repository to "sync_blender_master"](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#2--add-the-blender-remote-repository-to-sync_blender_master)
+- [3. Get all the LFS files to the repo to be able to work](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#3--get-all-the-lfs-files-to-the-repo-to-be-able-to-work)
+- [4. If LFS is failing due to remote confusion, download the LFS files for Blender/Bforartists with --skip-smudge](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#4--if-lfs-is-failing-due-to-remote-confusion-download-the-lfs-files-for-blenderbforartists-with---skip-smudge)
+- [5. Check if LFS is all fine](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#5--check-if-lfs-is-all-fine)
+- [6. Pull and Update Origin Master](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#6--pull-and-update-origin-master)
+- [7. Pull and Update Blender Main](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#7--pull-and-update-blender-main)
+- [8. Delete the build solutions from Chapter 1 - you now should build from the "sync_blender_master"](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#8--delete-the-build-solutions-from-chapter-1---you-now-should-build-from-the-sync_blender_master)
+- [9. Compile and test](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#9--compile-and-test)
 ### Merge:
-- **Chapter 03 - Routine Merge**
--  A.  Backup Clones for history comparison snapshots
-- 1. Copy the Bforartists clone for a backup of the backup
-- 2. Copy the Blender clone for a backup of your last merge
-- 3.  Fetch Pull in the original Blender Clone for the latest from Blender
-- B.  Start clean and merge the Master into the working branch
-- 1. Fetch latest changes from both remotes…
-- 2. Reset and clean the master branch.
-- 3.  Update master
-- 4.  Switch to working branch
-- 5.  Merge master to the working branch
-- C.  Update LFS, merge then push it to remotes
-- D.  Update Blender and merge it to the working branch
-- E.  Resolve Conflicts, with bias towards Bforartists (HEAD)
-- F.  Test  Compile and Debug
-- 10.  Commit and Push the merge
+- [**Chapter 03 - Routine Merge**](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#a--backup-clones-for-history-comparison-snapshots)
+-  [A.  Backup Clones for history comparison snapshots](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#a--backup-clones-for-history-comparison-snapshots)
+- [B.  Start clean and merge the Master into the working branch](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#b--start-clean-and-merge-the-master-into-the-working-branch)
+- [1. Fetch latest changes from both remotes…](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#1--fetch-latest-changes-from-both-remotes)
+- [2. Reset and clean the master branch.](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#2--reset-and-clean-the-master-branch)
+- [3.  Update master](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#3--update-master)
+- [4.  Switch to working branch](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#4--switch-to-working-branch)
+- [5.  Merge master to the working branch](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#5--merge-master-to-the-working-branch)
+- [C.  Update LFS, merge then push it to remotes](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#c-update-lfs-merge-then-push-it-to-remotes)
+- [D.  Update Blender and merge it to the working branch](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#d--update-blender-and-merge-it-to-the-working-branch)
+- [E.  Resolve Conflicts, with bias towards Bforartists (HEAD)](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#e--resolve-conflicts-with-bias-towards-bforartists-head)
+- [F.  Test  Compile and Debug](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#f--test--compile-and-debug)
+- [10.  Commit and Push the merge](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#10--commit-and-push-the-merge)
 
 *A rough representation of how the remotes and merge branch work weekly:*
 ![ONENOTE_tAKO5R6DGD](https://github.com/user-attachments/assets/47e48f59-af25-4436-9298-03b27bf01244)
 
 **Note:** This tutorial uses git command line commands, but with a Windows Powershell bias and mention of Meld and Tortoise Git. You may need to "translate" for other platforms and workflows. 
+
+
+***
 
 # Preliminary Setup
 
@@ -298,6 +297,8 @@ Or do  a lite compile (disables most dependencies and gets mostly GUI going):
 
 If the compile completed, and the build launches in the /bin/ folder, then you're ready to rumble! 
 
+
+***
 
 # Chapter 3 - Routine Merge
 ## A.  Backup Clones for history comparison snapshots
