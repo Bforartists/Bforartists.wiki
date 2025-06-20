@@ -1,8 +1,43 @@
+
 Regarding the merge, every programmer with some experience with Git should be able to do it - but it can be labour intensive and crucial for the survival of the fork. What is time consuming is to learn what code is important for Bforartist so that you don’t accidentally erase what is built already - it is recommended someone do a merge atleast once a week. 
 
+# Indice
+### Preliminary Setup:
+- **Chapter 01 - Create Backup clones of both Blender and Bforartists**
+- 1. Clone and download the Bforartists Repository
+- 2. Clone and download the Blender Repository
+- **Chapter 02 -Prepare the working branch: sync_blender_main with both remotes**
+- 1. Download another Bforartists clone (or your repository) to a folder called "sync_blender_main"
+- 2. Add the Blender remote repository to "sync_blender_master"
+- 3. Get all the LFS files to the repo to be able to work
+- 4. If LFS is failing due to remote confusion, download the LFS files for Blender/Bforartists with --skip-smudge
+- 5. Check if LFS is all fine
+- 6. Pull and Update Origin Master
+- 7. Pull and Update Blender Main
+- 8. Delete the build solutions from Chapter 1 - you now should build from the "sync_blender_master"
+- 9. Compile and test
+### Merge:
+- **Chapter 03 - Routine Merge**
+-  A.  Backup Clones for history comparison snapshots
+- 1. Copy the Bforartists clone for a backup of the backup
+- 2. Copy the Blender clone for a backup of your last merge
+- 3.  Fetch Pull in the original Blender Clone for the latest from Blender
+- B.  Start clean and merge the Master into the working branch
+- 1. Fetch latest changes from both remotes…
+- 2. Reset and clean the master branch.
+- 3.  Update master
+- 4.  Switch to working branch
+- 5.  Merge master to the working branch
+- C.  Update LFS, merge then push it to remotes
+- D.  Update Blender and merge it to the working branch
+- E.  Resolve Conflicts, with bias towards Bforartists (HEAD)
+- F.  Test  Compile and Debug
+- 10.  Commit and Push the merge
+
+*A rough representation of how the remotes and merge branch work weekly:*
 ![ONENOTE_tAKO5R6DGD](https://github.com/user-attachments/assets/47e48f59-af25-4436-9298-03b27bf01244)
 
-**Note:** This tutorial uses git command line commands, but with a Windows Powershell bias and mention of Meld and Tortoise Git. You may need to "translate" for other platforms. 
+**Note:** This tutorial uses git command line commands, but with a Windows Powershell bias and mention of Meld and Tortoise Git. You may need to "translate" for other platforms and workflows. 
 
 # Preliminary Setup
 
@@ -351,7 +386,7 @@ Now merge.
 
 Then solve any merge conflicts, though there should not be a case.
 
-## **C -  Update LFS, merge then push it to remotes**
+## **C. Update LFS, merge then push it to remotes**
 
 ### **6.1.  Fetch and Checkout all LFS files from origin (Bforartists remote) and blender (Blender remote)**
 
@@ -515,7 +550,7 @@ This will moan of conflict issues. Don't fret.
 
 **Tip:** Use Tortoise Git to see a list of conflicts, or use VSCode to see conflict to then have a short-hand access of files to resolve.
 
-## E.  Resolve Conflict, with bias towards Bforartists (HEAD)
+## E.  Resolve Conflicts, with bias towards Bforartists (HEAD)
 
 ### **8.1 About resolving conflicts: there will merge conflict warnings. That's ok. Now resolve the conflicts manually.**
 How you do this is up to you, but Meld for Windows is good, and Tortoise git hooked to Meld is also fine. There are other solutions with VIM, VSCode, etc - but a 3 column view usually is the easiest user experience to compare and resolve (left HEAD, middle combined, and right INCOMING). 
@@ -550,7 +585,7 @@ Some documents have a bias and any conflicts can be quickly resolved without the
  4.   The rest (core arquitecture) can have a Blender bias and most often won't conflict, but be careful to review if there is.
 
 #### **8.3  Concerning `space_3dview.py` conflicts**
-This document has the most amount of changes, so a comparible merge is almost always faulty. To solve this conflict is often manually splicing in changes. 
+This document has the most amount of changes, so a comparable merge is almost always faulty. To solve this conflict is often easier to manually splice in changes. 
 
 1. Compare current Blender file with last weeks Blender file (use Meld with the backup clones of Blender you previously did) with a "Snapshot comparison"
 2. Take note of changes
@@ -560,7 +595,7 @@ This document has the most amount of changes, so a comparible merge is almost al
 6. (Optional) Find relevant commit log for the new task
 
 #### **8.4 Concerning themes `user_default_theme.c`:**
-Don't merge incoming changes, but regenerate this file from the Bforartists theme file. If the build can't compile due to theme issues, squash and revert this file to Blender (INCOMING), then rebuild the theme from the `Bforartists.xml` theme after compiling. 
+Don't merge incoming changes, but regenerate this file from the Bforartists theme file. If the build can't compile due to theme issues, squash and revert this file to Blender (INCOMING), then rebuild the theme from the `Bforartists.xml` after compiling. 
 
 **Note:** *It is now common that Blender breaks theme code as they are trying to minimize it now.*
 
@@ -582,7 +617,7 @@ This one is a little tricky as the documents can't compare and merge easily, so 
  - Preserve changes in `versioning_userdef.cc` with clean memory handling for custom operators properties
  - Goo engine code that also affects line width in GPU drawing code
  - Menu order and consistency in python interface files
- - Collapsed disabled properties and sub-panels in interface files (may not comparible in a merge, so guide by using the "prop" values)
+ - Collapsed disabled properties and sub-panels in interface files (may not comparable in a merge, so guide by using the "prop" values python code)
 
 #### **8.8  Now merge changes from submodules into the `/scripts/addons_core` folder and compare addons**
 Preserve Bforartists changes to included core addons or extensions updates:
@@ -603,7 +638,9 @@ This will help find issues with typos and Cmake, and C++ issues. How you solve t
  3. Reboot system
 
 #### **9.2.  Debug Compilation issues**
-Follow the cookie crumb issues of the compilation process, either from the terminal warnings or launch warnings. Most errors in the build process are evident to what is wrong, in most cases. Other times it might be a chained issue. This is a whack-a-mole time. 
+Follow the cookie crumb issues of the compilation process, either from the terminal warnings or launch warnings. Most errors in the build process are evident to what is wrong, in most cases. Other times it might be a chained issue. This is a whack-a-mole time 
+
+**Tip:** *If things are too broken, revert the trouble file and/or re-compare to the Blender backup files if things get messy - or start the merge again by aborting the merge, resetting the repository, cleaning things up, and repeating the process.* 
 
 #### **9.3.  Do a full Release compilation (optional)**
 This is to test GPU issues, like hip, optix or cuda. This compilation can take up to 1.5 hours with full arquitecture for Cycles, alternatively a `make full` will get you most of the way there to test things if necessary. 
@@ -633,6 +670,6 @@ This will test on Macos and Linux and Windows with a simple `make` command (no G
 If one of them fail, the build script on github should show the error and can be retriggered after committing and pushing the fix. 
 
  #### **10.4 -  Merge Pull request and done!**
- After successful compilations on the Github actions, and local compilations, and tests - the merge is done and can be pulled and merged into the master branch. 
+After successful compilations on the Github actions, and local compilations, and tests - the merge is done and can be pulled and merged into the master branch. 
 
 Celebration time! The fork survives yet another day. 🎉Thank you for keeping Bforartists alive and well! 💙
