@@ -1,13 +1,19 @@
 # Introduction
-To do changes to the default theme, you have to recompile them to the repository. 
+To do changes to the default theme, you have to recompile them to the repository in order to change the default preset. 
 The theming is _not _stored in the `startup.blend`. But needs to be recreated from the `userpref.blend` file.
 
-WARNING: Do _not_ edit the theme files nor merge to the theme files by hand. Always re-generate. 
+**⚠️WARNING:** Do _not_ edit the theme files nor merge to the theme files by hand. Always re-generate. 
+
+**Note:** _This assumes your are on windows using command prompt, but on linux the workflow should be similar. _
 
 ## Steps
-**1. Save the theme to disk from the theme Editor in the User Preferences.**
+### 0. First make sure you have zstandard installed to use. 
+Open the command prompt and install it, make sure you have pip installed first too. 
+`python -m pip install zstandard`
 
-The Add Preset button does this then saves it in to the user preferences folder. 
+### 1. Save the theme to disk from the theme Editor in the User Preferences.**
+
+The "Save" button does this then saves it in to the user preferences folder. Name it to "Bforartists". This will create a Bforartists.xml file we can now use as a preset. 
 
 **2. Copy the theme file to the repository**
 
@@ -21,9 +27,11 @@ To change the built-in factory presets you need to save a `userpref.blend,` then
 
 This script recreates the `userdef_default_theme.c` in the `\release\datafiles\userdef` from the copied `userpref.blend` for factory resets of the theme.
 
+If you can't see clear instructions, proceed. 
+
 **5. Run Script to compile the new theme**
 
-Open terminal, and navigate to the utils folder, then run script from terminal.
+In the command prompt Open terminal, and navigate to the utils folder, then run script from terminal.
 
 Note: Windows does not auto detect the required python version. So with windows the useage in the console bellow.
 
@@ -40,6 +48,9 @@ If you just have python 3 installed:
 `python3 blender_theme_as_c.py userpref.blend`
 
 **6. Compile Bforartists, remove user preferences to test, then test build to confirm changes**
+
+
+***
 
 ### Notes from instruction in file:
 ```
