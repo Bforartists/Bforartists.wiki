@@ -4,7 +4,7 @@ The theming is _not _stored in the `startup.blend`. But needs to be recreated fr
 
 **⚠️WARNING:** Do _not_ edit the theme files nor merge to the theme files by hand. Always re-generate. 
 
-**Note:** _This assumes your are on windows using command prompt, but on linux the workflow should be similar. _
+**Note:** _This assumes your are on windows using command prompt, but on linux the workflow should be similar._
 
 ## Steps
 ### 0. First make sure you have zstandard installed to use. 
