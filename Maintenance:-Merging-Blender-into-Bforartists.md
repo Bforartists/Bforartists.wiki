@@ -159,7 +159,7 @@ Now checkout the branch to have it stored locally to checkout to easily.
 
 #### **2.  Add the Blender remote repository to "sync_blender_master"**
 
-*Now let's add blender to this repository, so you now have both Blender and the Bforartist origin.*
+*Now let's add blender to this repository, so you now have both Blender and the Bforartists origin.*
 
 Make sure Blender is also added as a remote
 
@@ -175,18 +175,20 @@ Now get all Blender branches and checkout the main:
 
 `git fetch blender`
 
-Now checkout the branch to have it stored locally to checkout to easily.
+Now checkout the main branch to have it stored locally to checkout to easily - ⚠️ **IMPORTANT** this may error (due to LFS missing, which we haven't downloaded yet), so strong arm it it.
 
-`git checkout -b main remotes/blender/main`
+`git checkout -b main remotes/blender/main --force`
 
 **Tip:** TortoiseGit (Windows) give you a gui to do this easily with the checkout command. Search for the remote branch, and then it will do it for you.
 
 #### 3. "Make Update" of both remotes to get libraries and LFS files
+Ideally, this would have been what you would have done previously. But now this may error. 
+
 Make sure you are in the blender main
 
 `git status`
 
-If not switch to it. 
+If not switch to it. If it can't checkout to main, skip to **step 4** and troubleshoot LFS.  
 
 `git checkout main`
 
@@ -209,9 +211,16 @@ Press Y to confirm, if prompted
 If you have no issues, you will be able to start the merge at **Step 6
 **, start clean and compile. 
 
+**Tip:** Hard reset and clean may help if LFS was having issues when downloading the overlap from both remotes. 
+
+`git reset --hard`
+
+`git clean -fd`
+
+
 #### **⚠️ 4.  If make Update fails, get all the LFS files to the repo manually to be able to work**
 
-If make update fails, follow these steps and manually checkout and force download LFS. 
+If make update fails (usually due to missing pointers from Bforartists on the Blender LFS remote or missing files on the Bforartists LFS remote), follow these steps and manually checkout and force download LFS - which may help smoothen the ride. 
 
 Fetch all LFS files from all remotes. This will fetch what's available from Blender and Bforartists.
 
@@ -237,17 +246,14 @@ Then checkout the LFS files from both the origin and blender remotes
 
 From tests, the dual remote may complain of missing LFS files, so let's momentarily skip smudge conflict issues and pull from Blender and/or Bforartists again.
 
-Switch to the branch from the remote that is having a hard time (like main from blender or master from origin)
-
-`git checkout main`
-
 Install the ability to skip conflicts. 
 
 `git lfs install --skip-smudge`
 
 Then download the LFS again.
 
-`git lfs pull`
+`git lfs pull blender`
+`git lfs pull origin`
 
 Now revert the --skip-smudge and get LFS back to normal.
 
@@ -310,11 +316,7 @@ If `.\make update` wasn't done earlier, this will ask to confirm downloading eve
 #### **9.  Delete the build solutions from Chapter 1 - to  build from the "sync_blender_master" respository**
 *This will help debug the sync builds, as a dirty repository or build may not update dependencies, and if you have build solutions from the backup clones, the Cmake will fail.*
 
-**Tip:** Hard reset and clean may help if LFS was having issues. 
 
-`git reset --hard`
-
-`git clean -fd`
 
 #### **10.  Compile and test**
 Checkout to the two remote trunks to test compile:
