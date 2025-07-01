@@ -1,3 +1,4 @@
+
 Regarding the merge, every programmer with some experience with Git should be able to do it - but it can be labour intensive and crucial for the survival of the fork. What is time consuming is to learn what code is important for Bforartist so that you don’t accidentally erase what is built already - it is recommended someone do a merge atleast once a week. 
 
 # Indice
@@ -8,13 +9,14 @@ Regarding the merge, every programmer with some experience with Git should be ab
 - **[Chapter 2 - Prepare the working branch: sync_blender_main with both remotes](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#chapter-2---prepare-the-working-branch-sync_blender_main-with-both-remotes)**
 - [1. Download another Bforartists clone (or your repository) to a folder called "sync_blender_main"](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#1--download-another-bforartists-clone-or-your-repository-to-a-folder-called-sync_blender_main)
 - [2. Add the Blender remote repository to "sync_blender_master"](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#2--add-the-blender-remote-repository-to-sync_blender_master)
-- [3. Get all the LFS files to the repo to be able to work](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#3--get-all-the-lfs-files-to-the-repo-to-be-able-to-work)
-- [4. If LFS is failing due to remote confusion, download the LFS files for Blender/Bforartists with --skip-smudge](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#4--if-lfs-is-failing-due-to-remote-confusion-download-the-lfs-files-for-blenderbforartists-with---skip-smudge)
-- [5. Check if LFS is all fine](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#5--check-if-lfs-is-all-fine)
-- [6. Pull and Update Origin Master](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#6--pull-and-update-origin-master)
-- [7. Pull and Update Blender Main](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#7--pull-and-update-blender-main)
-- [8. Delete the build solutions from Chapter 1 - you now should build from the "sync_blender_master"](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#8--delete-the-build-solutions-from-chapter-1---you-now-should-build-from-the-sync_blender_master)
-- [9. Compile and test](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#9--compile-and-test)
+- [3. "Make Update" of both remotes to get libraries and LFS files](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#3--get-all-the-lfs-files-to-the-repo-to-be-able-to-work)
+- [4. ⚠️ If make Update fails, get all the LFS files to the repo manually to be able to work](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#3--get-all-the-lfs-files-to-the-repo-to-be-able-to-work)
+- [5. If LFS is failing due to remote confusion, download the LFS files for Blender/Bforartists with --skip-smudge](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#4--if-lfs-is-failing-due-to-remote-confusion-download-the-lfs-files-for-blenderbforartists-with---skip-smudge)
+- [6. Check if LFS is all fine](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#5--check-if-lfs-is-all-fine)
+- [7. Pull and Update Origin Master](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#6--pull-and-update-origin-master)
+- [8. Pull and Update Blender Main](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#7--pull-and-update-blender-main)
+- [9. Delete the build solutions from Chapter 1 - you now should build from the "sync_blender_master"](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#8--delete-the-build-solutions-from-chapter-1---you-now-should-build-from-the-sync_blender_master)
+- [10. Compile and test](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#9--compile-and-test)
 ### Merge:
 - [**Chapter 03 - Routine Merge**](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#a--backup-clones-for-history-comparison-snapshots)
 -  [A.  Backup Clones for history comparison snapshots](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#a--backup-clones-for-history-comparison-snapshots)
@@ -165,7 +167,7 @@ Make sure Blender is also added as a remote
 
 Add the  Blender remote with https.
 
-`git remote add blender` [https://projects.blender.org/blender/blender.git](https://projects.blender.org/blender/blender.git)`
+`git remote add blender` [https://projects.blender.org/blender/blender.git](https://projects.blender.org/blender/blender.git)
 
 **Note:** If you do have an SSH key from Blender and/or want to merge from your branch of Blender, and do plan to commit to Blender directly also, you could need these remote instructions: [https://devtalk.blender.org/t/blender-projects-is-moving-its-git-ssh-domain-to-git-blender-org/41098](https://devtalk.blender.org/t/blender-projects-is-moving-its-git-ssh-domain-to-git-blender-org/41098)`
 
@@ -179,7 +181,35 @@ Now checkout the branch to have it stored locally to checkout to easily.
 
 **Tip:** TortoiseGit (Windows) give you a gui to do this easily with the checkout command. Search for the remote branch, and then it will do it for you.
 
-#### **3.  Get all the LFS files to the repo to be able to work**
+#### 3. "Make Update" of both remotes to get libraries and LFS files
+Make sure you are in the blender main
+
+`git status`
+
+If not switch to it. 
+
+`git checkout main`
+
+Then make the update, this will ask to download the libraries. Say yes. 
+
+`./make update`
+
+Press Y to confirm.
+
+Wait a moment, then do the same for the Bforartists origin master
+
+`git checkout master`
+
+`./make update`
+
+Press Y to confirm, if prompted
+
+If you have no issues, you will be able to start the merge at **Step 6
+**, start clean and compile. 
+
+#### **⚠️ 4.  If make Update fails, get all the LFS files to the repo manually to be able to work**
+
+If make update fails, follow these steps and manually checkout and force download LFS. 
 
 Fetch all LFS files from all remotes. This will fetch what's available from Blender and Bforartists.
 
@@ -201,7 +231,7 @@ Then checkout the LFS files from both the origin and blender remotes
 
 **Note:** *This may take a while.*
 
-#### **4.  If LFS is failing due to remote confusion, download the LFS files for Blender/Bforartists with --skip-smudge**
+#### **5.  If LFS is failing due to remote confusion, download the LFS files for Blender/Bforartists with --skip-smudge**
 
 From tests, the dual remote may complain of missing LFS files, so let's momentarily skip smudge conflict issues and pull from Blender and/or Bforartists again.
 
@@ -221,7 +251,7 @@ Now revert the --skip-smudge and get LFS back to normal.
 
 `git lfs install --force`
 
-#### **5.  Check if LFS is all fine**
+#### **6.  Check if LFS is all fine**
 
 This will do a general check, if it says it's ok, move on.
 
@@ -233,7 +263,7 @@ If you want to see the pointers and files of the new LFS library, run this:
 
 Another manual check is seeing if the splashscreen is Bforartists under `/release/datafiles`
 
-#### **6.  Pull and Update Origin Master**
+#### **7.  Pull and Update Origin Master**
 
 `git checkout master`
 
@@ -258,7 +288,7 @@ Or do  a lite compile (disables most dependencies and gets mostly GUI going):
 
 `./make lite`
 
-#### **7.  Pull and Update Blender Main**
+#### **8.  Pull and Update Blender Main**
 
 `git checkout main`
 
@@ -277,10 +307,16 @@ If `.\make update` wasn't done earlier, this will ask to confirm downloading eve
 `git submodule foreach git pull --rebase origin main`
 
 
-#### **8.  Delete the build solutions from Chapter 1 - you now should build from the "sync_blender_master"**
+#### **9.  Delete the build solutions from Chapter 1 - you now should build from the "sync_blender_master"**
 *This will help debug the sync builds, as a dirty repository or build may not update dependencies, and if you have build solutions from the backup clones, the Cmake will fail.*
 
-#### **9.  Compile and test**
+Hard reset and clean may help if LFS was having issues. 
+
+`git reset --hard`
+
+`git clean -fd`
+
+#### **10.  Compile and test**
 Checkout to the two remote trunks to test compile:
 
 `git checkout main` / `git checkout master`
