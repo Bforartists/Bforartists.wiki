@@ -9,6 +9,7 @@ Regarding the merge, every programmer with some experience with Git should be ab
 - **[Chapter 2 - Prepare the working branch: sync_blender_main with both remotes](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#chapter-2---prepare-the-working-branch-sync_blender_main-with-both-remotes)**
 - [1. Download another Bforartists clone (or your repository) to a folder called "sync_blender_main"](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#1--download-another-bforartists-clone-or-your-repository-to-a-folder-called-sync_blender_main)
 - [2. Add the Blender remote repository to "sync_blender_master"](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#2--add-the-blender-remote-repository-to-sync_blender_master)
+- 3. [Force Checkout the Blender main branch to have it local (for LFS)](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#3--get-all-the-lfs-files-to-the-repo-to-be-able-to-work)
 - [3. "Make Update" of both remotes to get libraries and LFS files](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#3--get-all-the-lfs-files-to-the-repo-to-be-able-to-work)
 - [4. ⚠️ If make Update fails, get all the LFS files to the repo manually to be able to work](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#3--get-all-the-lfs-files-to-the-repo-to-be-able-to-work)
 - [5. ⚠️ If LFS continues to fail due to remote confusion, force download the LFS files for Blender/Bforartists with --skip-smudge](https://github.com/Bforartists/Bforartists/wiki/Maintenance:-Merging-Blender-into-Bforartists#4--if-lfs-is-failing-due-to-remote-confusion-download-the-lfs-files-for-blenderbforartists-with---skip-smudge)
@@ -171,17 +172,19 @@ Add the  Blender remote with https.
 
 **Note:** If you do have an SSH key from Blender and/or want to merge from your branch of Blender, and do plan to commit to Blender directly also, you could need these remote instructions: [https://devtalk.blender.org/t/blender-projects-is-moving-its-git-ssh-domain-to-git-blender-org/41098](https://devtalk.blender.org/t/blender-projects-is-moving-its-git-ssh-domain-to-git-blender-org/41098)`
 
-Now get all Blender branches and checkout the main:
-
-`git fetch blender`
-
+#### 3. Force Checkout the Blender main branch to have it local (for LFS)
 Now checkout the main branch to have it stored locally to checkout to easily - ⚠️ **IMPORTANT** this may error (due to LFS missing, which we haven't downloaded yet), so strong arm it it.
 
 `git checkout -b main remotes/blender/main --force`
 
 **Tip:** TortoiseGit (Windows) give you a gui to do this easily with the checkout command. Search for the remote branch, and then it will do it for you.
 
-#### 3. "Make Update" of both remotes to get libraries and LFS files
+Now get all Blender branches and checkout the main:
+
+`git fetch blender`
+
+
+#### 4. "Make Update" of both remotes to get libraries and LFS files
 Ideally, this would have been what you would have done previously. But now this may error. 
 
 Make sure you are in the blender main
