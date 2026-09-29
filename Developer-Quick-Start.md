@@ -35,9 +35,9 @@ Optional GPU acceleration for Cycles rendering:
 
 | Backend | Guide |
 |---------|-------|
-| 🟩 **CUDA** | [CUDA 11.4.1 (Linux)](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Linux) · [Windows](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Windows) · [12.8 Ubuntu 24.04](https://github.com/Bforartists/Bforartists/wiki/How-to-install-CUDA-12.8-on-Ubuntu-24.04) |
-| 🟥 **HIP** | [5.3.2 Fedora 38](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-5.3.2-Fedora-Linux-38) · [6.4.3 Ubuntu 24.04](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-6.4.3-on-Ubuntu-24.04) · [Compiler (Linux)](https://github.com/Bforartists/Bforartists/wiki/Install-HIP-5.3.2-Compiler-Linux) · [Windows](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-on-Windows) |
-| 🟦 **OptiX** | [OptiX 7.3 (Linux)](https://github.com/Bforartists/Bforartists/wiki/Install-OptiX-7.3-on-Linux) |
+| 🟩 **CUDA** | [Installing the CUDA Toolkit](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-Toolkit) |
+| 🟥 **HIP** | [Installing the HIP SDK (ROCm)](https://github.com/Bforartists/Bforartists/wiki/Installing-HIP-SDK) |
+| 🟦 **OptiX** | [Installing the OptiX SDK](https://github.com/Bforartists/Bforartists/wiki/Installing-OptiX-SDK) |
 
 See [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup) for which version to choose.
 

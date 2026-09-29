@@ -70,9 +70,9 @@ See [Changing the Default Theme](https://github.com/Bforartists/Bforartists/wiki
 
 ## 🟥 HIP / GPU issues
 
-- **Windows HIP**: install to a path **without spaces** (e.g. `C:\ROCm`) — this is critical. `perl` is required by the HIP compiler; install it via [Scoop](https://scoop.sh/).
-- **GCC 11 on Ubuntu 22.04** (GLIBC 2.35): known compatibility issues — see the Linux CUDA page.
+- **Windows HIP**: install to a path **without spaces** (e.g. `C:\ROCm`) — this is critical. `perl` is required by the HIP compiler; install it via [Scoop](https://scoop.sh/). See [Installing the HIP SDK](https://github.com/Bforartists/Bforartists/wiki/Installing-HIP-SDK).
 - **Cycles GPU build**: make sure the toolkit `*_ROOT_DIR` (e.g. `OPTIX_ROOT_DIR`) is passed to `make`.
+- **Toolkit versions**: official builds use CUDA 13.4.1 (12.9.1 also built), HIP 7.2 Linux / 7.1 Windows, and OptiX 8.0.0. See [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup).
 
 See [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup).
 

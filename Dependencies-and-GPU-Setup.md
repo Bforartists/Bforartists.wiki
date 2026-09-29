@@ -8,43 +8,38 @@ Most of Bforartists (and Blender) can be built **without a GPU** — the compute
 
 ## Which GPU backend do I need?
 
-| Backend | Vendor | Typical version | Platform guides |
-|---------|--------|-----------------|-----------------|
-| 🟩 **CUDA** | Nvidia | 11.4.1 / 12.8 | [11.4.1 Linux](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Linux) · [11.4.1 Windows](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Windows) · [12.8 Ubuntu 24.04](https://github.com/Bforartists/Bforartists/wiki/How-to-install-CUDA-12.8-on-Ubuntu-24.04) |
-| 🟥 **HIP** | AMD | 5.3.2 / 6.4.3 | [5.3.2 Fedora 38](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-5.3.2-Fedora-Linux-38) · [6.4.3 Ubuntu 24.04](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-6.4.3-on-Ubuntu-24.04) · [Compiler](https://github.com/Bforartists/Bforartists/wiki/Install-HIP-5.3.2-Compiler-Linux) · [Windows](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-on-Windows) |
-| 🟦 **OptiX** | Nvidia | 7.3 | [OptiX 7.3 (Linux)](https://github.com/Bforartists/Bforartists/wiki/Install-OptiX-7.3-on-Linux) |
+| Backend | Vendor | Version | Guide |
+|---------|--------|---------|-------|
+| 🟩 **CUDA** | Nvidia | **13.4.1** (buildbot default; 12.9.1 also built; min tested 12) | [Installing the CUDA Toolkit](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-Toolkit) |
+| 🟥 **HIP** | AMD | **7.2** Linux / **7.1** Windows (min 6.0) | [Installing the HIP SDK (ROCm)](https://github.com/Bforartists/Bforartists/wiki/Installing-HIP-SDK) |
+| 🟦 **OptiX** | Nvidia | **8.0.0** (min 8.0.0) | [Installing the OptiX SDK](https://github.com/Bforartists/Bforartists/wiki/Installing-OptiX-SDK) |
 
-> 💡 The CUDA **11.4.1** toolkit was the version used by official Blender release builds as of early 2023 — check Blender's current pipeline config for the latest target.
+> 💡 Versions are pinned in `build_files/buildbot/config/blender_version.cmake` (what official builds use) and `build_files/build_environment/cmake/versions.cmake` (`RELEASE_*` reference pins).
 
 ---
 
 ## CUDA
 
-- 🟩 [CUDA 11.4.1 Toolkit only (Linux)](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Linux)
-- 🟩 [CUDA 11.4.1 Toolkit only (Windows)](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Windows)
-- 🟩 [CUDA 12.8 (Ubuntu 24.04)](https://github.com/Bforartists/Bforartists/wiki/How-to-install-CUDA-12.8-on-Ubuntu-24.04)
+- 🟩 [Installing the CUDA Toolkit](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-Toolkit) — toolkit only, no driver or Nvidia GPU needed; runfile, apt and Windows installer variants
 
-> ⚠️ On Ubuntu 22.04 and distributions with GLIBC 2.35, GCC 11 has known issues — see the note in the Linux CUDA page.
+> ⚠️ The old CUDA 11.4.1 GLIBC / GCC-11 issue on Ubuntu 22.04 no longer applies — CUDA 12/13 are the tested targets.
 
 ---
 
 ## HIP (AMD)
 
-- 🟥 [HIP SDK 5.3.2 (Fedora Linux 38)](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-5.3.2-Fedora-Linux-38)
-- 🟥 [HIP SDK 6.4.3 (Ubuntu 24.04)](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-6.4.3-on-Ubuntu-24.04)
-- 🟥 [HIP 5.3.2 Compiler (Linux)](https://github.com/Bforartists/Bforartists/wiki/Install-HIP-5.3.2-Compiler-Linux)
-- 🪟 [HIP SDK on Windows](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-on-Windows) — install to a path **without spaces** (e.g. `C:\ROCm`) and install `perl` via Scoop
+- 🟥 [Installing the HIP SDK (ROCm)](https://github.com/Bforartists/Bforartists/wiki/Installing-HIP-SDK) — Ubuntu, Fedora/RHEL/Rocky and Windows; install to a path **without spaces** (e.g. `C:\ROCm`) and install `perl` via Scoop on Windows
 
 ---
 
 ## OptiX
 
-- 🟦 [OptiX 7.3 (Linux)](https://github.com/Bforartists/Bforartists/wiki/Install-OptiX-7.3-on-Linux)
+- 🟦 [Installing the OptiX SDK](https://github.com/Bforartists/Bforartists/wiki/Installing-OptiX-SDK)
 
 Supply the SDK to the build with:
 
 ```bash
-BUILD_CMAKE_ARGS="-DOPTIX_ROOT_DIR=/usr/local/NVIDIA-OptiX-SDK-7.3.0-linux64-x86_64" make release
+BUILD_CMAKE_ARGS="-DOPTIX_ROOT_DIR=/usr/local/NVIDIA-OptiX-SDK-8.0.0-linux64-x86_64" make release
 ```
 
 You can also define `OPTIX_ROOT_DIR` as an environment variable.

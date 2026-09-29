@@ -27,7 +27,7 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 |----------|-------|-------|
 | 🪟 **Windows 10 / 11** | [Building Bforartists on Windows](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists-on-Windows) | Joint Bforartists + Blender development environment |
 | 🐧 **Rocky 8 / RHEL** | [Building on Rocky8 Linux](https://github.com/Bforartists/Bforartists/wiki/Building-a-Bforartists-(or-Blender)-3.5-release-build-on-Rocky8-Linux) | Release build with CUDA, OptiX and HIP |
-| ⚙️ **GPU backends** | [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup) | CUDA 11.4.1 / 12.8, HIP SDK 5.3.2 / 6.4.3, OptiX 7.3 |
+| ⚙️ **GPU backends** | [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup) | CUDA 13.4.1 / 12.9.1, HIP SDK 7.2 / 7.1, OptiX 8.0.0 |
 
 > 💡 New here? Read the [Developer Quick Start](https://github.com/Bforartists/Bforartists/wiki/Developer-Quick-Start) first, then follow the guide for your platform.
 
@@ -56,14 +56,9 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 
 | Page | Description |
 |------|-------------|
-| 🟩 [CUDA 11.4.1 Toolkit (Linux)](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Linux) | CUDA toolkit only — no driver, no Nvidia GPU needed |
-| 🟩 [CUDA 11.4.1 Toolkit (Windows)](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Windows) | CUDA toolkit only — no driver, no Nvidia GPU needed |
-| 🟩 [CUDA 12.8 (Ubuntu 24.04)](https://github.com/Bforartists/Bforartists/wiki/How-to-install-CUDA-12.8-on-Ubuntu-24.04) | Install CUDA 12.8 on Ubuntu 24.04 |
-| 🟥 [HIP SDK 5.3.2 (Fedora Linux 38)](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-5.3.2-Fedora-Linux-38) | AMD HIP SDK on Fedora 38 |
-| 🟥 [HIP SDK 6.4.3 (Ubuntu 24.04)](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-6.4.3-on-Ubuntu-24.04) | AMD HIP SDK on Ubuntu 24.04 |
-| 🟥 [HIP 5.3.2 Compiler (Linux)](https://github.com/Bforartists/Bforartists/wiki/Install-HIP-5.3.2-Compiler-Linux) | HIP compiler instructions and notes |
-| 🪟 [HIP SDK on Windows](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-on-Windows) | Windows HIP SDK install and common pitfalls |
-| 🟦 [OptiX 7.3 (Linux)](https://github.com/Bforartists/Bforartists/wiki/Install-OptiX-7.3-on-Linux) | OptiX SDK installation on Linux |
+| 🟩 [Installing the CUDA Toolkit](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-Toolkit) | CUDA toolkit only — no driver, no Nvidia GPU needed |
+| 🟥 [Installing the HIP SDK (ROCm)](https://github.com/Bforartists/Bforartists/wiki/Installing-HIP-SDK) | AMD HIP SDK on Ubuntu, Fedora/RHEL/Rocky and Windows |
+| 🟦 [Installing the OptiX SDK](https://github.com/Bforartists/Bforartists/wiki/Installing-OptiX-SDK) | OptiX SDK installation on Linux |
 
 ### 📦 Packaging & Release
 
@@ -104,7 +99,7 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 
 | Metric | Value |
 |--------|-------|
-| 📄 Wiki pages | 29 |
+| 📄 Wiki pages | 24 |
 | 🖥️ Documented build platforms | 2 (Windows, Rocky8 / RHEL Linux) |
 | ⚙️ GPU backends | 3 (CUDA, HIP, OptiX) |
 | 🔀 Merge cadence | Recommended at least once a week |

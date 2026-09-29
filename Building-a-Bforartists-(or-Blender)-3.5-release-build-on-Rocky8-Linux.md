@@ -11,13 +11,13 @@ sudo dnf install wayland-devel wayland-protocols-devel libxkbcommon-devel dbus-d
 ```
 
 ## Install CUDA*
-Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Linux)
+Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-Toolkit)
 
 ## Install OptiX*
-Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Install-OptiX-7.3-on-Linux)
+Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Installing-OptiX-SDK)
 
 ## Install HIP*
-Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Install-HIP-5.3.2-Compiler-Linux#rocky-8)
+Follow this [guide](https://github.com/Bforartists/Bforartists/wiki/Installing-HIP-SDK)
 
 ## Download sources*
 ```
@@ -38,7 +38,7 @@ svn checkout https://svn.blender.org/svnroot/bf-blender/trunk/lib/linux_x86_64_g
 scl enable gcc-toolset-11 bash
 cd ~/bfa-git/Bforartists
 make update
-BUILD_CMAKE_ARGS="-DOPTIX_ROOT_DIR=/usr/local/NVIDIA-OptiX-SDK-7.3.0-linux64-x86_64" make release
+BUILD_CMAKE_ARGS="-DOPTIX_ROOT_DIR=/usr/local/NVIDIA-OptiX-SDK-8.0.0-linux64-x86_64" make release
 ```
 you can also now define OPTIX_ROOT_DIR as an environment variable as of https://projects.blender.org/blender/blender/pulls/111928  
 Note: you can add `source scl_source enable gcc-toolset-11` to your `~/.bash_profile` to avoid running `scl enable gcc-toolset-11 bash` every time before compiling
