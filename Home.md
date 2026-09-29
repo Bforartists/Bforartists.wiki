@@ -73,7 +73,8 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 
 | Page | Description |
 |------|-------------|
-| 🔀 [Merging Blender into Bforartists](https://github.com/Bforartists/Bforartists/wiki/Maintenance-Merging-Blender-into-Bforartists) | Routine weekly merge workflow (the big one) |
+| 🔀 [Merging Blender into Bforartists](https://github.com/Bforartists/Bforartists/wiki/Maintenance-Merging-Blender-into-Bforartists) | Automated weekly merge of upstream Blender (script + conflict resolution) |
+| 📝 [Weekly Reports & Documentation](https://github.com/Bforartists/Bforartists/wiki/Weekly-Reports) | Generate the weekly changelog, take screenshots, and know what to document |
 | 🔧 [Troubleshooting](https://github.com/Bforartists/Bforartists/wiki/Troubleshooting) | Build failures, LFS pointers, merge and theme conflicts |
 
 ### 🤝 Contributing & Community
@@ -91,6 +92,7 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 
 | Page | Description |
 |------|-------------|
+| 🗄️ [Manual Blender merge workflow](https://github.com/Bforartists/Bforartists/wiki/Archived-Manual-Blender-Merge) | Legacy step-by-step merge (superseded by the script) |
 | 🗄️ [Building on Debian 10 with CUDA and OptiX](https://github.com/Bforartists/Bforartists/wiki/Archived-Building-on-Debian-10-with-CUDA-and-OptiX) | Archived build instructions |
 | 🗄️ [Installing CUDA 11.1 Toolkit (Ubuntu 20.04)](https://github.com/Bforartists/Bforartists/wiki/Archived-Installing-CUDA-11.1-Toolkit-Ubuntu-20.04) | Archived CUDA toolkit install |
 
@@ -100,7 +102,7 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 
 | Metric | Value |
 |--------|-------|
-| 📄 Wiki pages | 25 |
+| 📄 Wiki pages | 27 |
 | 🖥️ Documented build platforms | 2 (Windows, Rocky8 / RHEL Linux) |
 | ⚙️ GPU backends | 4 (CUDA, HIP, OptiX, oneAPI) |
 | 🔀 Merge cadence | Recommended at least once a week |

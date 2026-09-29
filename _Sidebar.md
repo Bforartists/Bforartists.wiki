@@ -1,4 +1,4 @@
-- 🏠 [Home](https://github.com/Bforartists/Bforartists/wiki/Home)
+﻿- 🏠 [Home](https://github.com/Bforartists/Bforartists/wiki/Home)
 - 🚀 **Getting Started**
   - 🧭 [Developer Quick Start](https://github.com/Bforartists/Bforartists/wiki/Developer-Quick-Start)
   - 🏗️ [Building Bforartists](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists)
@@ -19,6 +19,7 @@
   - 📚 [Preparing Documentation for a Release](https://github.com/Bforartists/Bforartists/wiki/How-to-prepare-documentation-for-a-release)
 - 🔧 **Maintenance**
   - 🔀 [Merging Blender into Bforartists](https://github.com/Bforartists/Bforartists/wiki/Maintenance-Merging-Blender-into-Bforartists)
+  - 📝 [Weekly Reports & Documentation](https://github.com/Bforartists/Bforartists/wiki/Weekly-Reports)
   - 🐛 [Troubleshooting](https://github.com/Bforartists/Bforartists/wiki/Troubleshooting)
 - 🤝 **Contributing & Community**
   - 🚀 [Become a Developer](https://github.com/Bforartists/Bforartists/wiki/Become-a-Developer)
@@ -28,5 +29,6 @@
   - 🐛 [Bug Reporting Guide](https://github.com/Bforartists/Bforartists/wiki/Bug-reporting-guide)
   - 🏅 [Credits Page](https://github.com/Bforartists/Bforartists/wiki/Bforartists-Credits-page)
 - 🗄️ **Archived**
+  - 🗄️ [Manual Blender merge workflow](https://github.com/Bforartists/Bforartists/wiki/Archived-Manual-Blender-Merge)
   - 🗄️ [Building on Debian 10 with CUDA and OptiX](https://github.com/Bforartists/Bforartists/wiki/Archived-Building-on-Debian-10-with-CUDA-and-OptiX)
   - 🗄️ [Installing CUDA 11.1 Toolkit (Ubuntu 20.04)](https://github.com/Bforartists/Bforartists/wiki/Archived-Installing-CUDA-11.1-Toolkit-Ubuntu-20.04)

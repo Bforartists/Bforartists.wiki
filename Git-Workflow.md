@@ -126,7 +126,7 @@ git lfs ls-files
 - Use a three‑column diff tool (e.g. [Meld](https://meldmerge.org/)) — left = HEAD, middle = combined, right = incoming.
 - `space_3dview.py`, `rna_nodetree.cc` and theme files are the usual troublemakers.
 
-See [Troubleshooting](https://github.com/Bforartists/Bforartists/wiki/Troubleshooting) and the full merge workflow in [Merging Blender into Bforartists](https://github.com/Bforartists/Bforartists/wiki/Maintenance-Merging-Blender-into-Bforartists).
+See [Troubleshooting](https://github.com/Bforartists/Bforartists/wiki/Troubleshooting) and the full merge workflow in [Merging Blender into Bforartists](https://github.com/Bforartists/Bforartists/wiki/Maintenance-Merging-Blender-into-Bforartists). Weekly reporting and user documentation are covered in [Weekly Reports & Documentation](https://github.com/Bforartists/Bforartists/wiki/Weekly-Reports).
 
 ---
 
