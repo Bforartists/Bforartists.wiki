@@ -25,6 +25,8 @@
   - 🔀 [Merging Blender into Bforartists](https://github.com/Bforartists/Bforartists/wiki/Maintenance-Merging-Blender-into-Bforartists)
   - 🐛 [Troubleshooting](https://github.com/Bforartists/Bforartists/wiki/Troubleshooting)
 - 🤝 **Contributing & Community**
+  - 🚀 [Become a Developer](https://github.com/Bforartists/Bforartists/wiki/Become-a-Developer)
+  - 🧠 [Git Workflow & Know-How](https://github.com/Bforartists/Bforartists/wiki/Git-Workflow)
   - 🤝 [Contributing](https://github.com/Bforartists/Bforartists/wiki/Contributing)
   - 📜 [Development Guide of Conduct, Rules and Guidelines](https://github.com/Bforartists/Bforartists/wiki/Development-Guide-of-Conduct,-Rules-and-Guidelines)
   - 🐛 [Bug Reporting Guide](https://github.com/Bforartists/Bforartists/wiki/Bug-reporting-guide)

@@ -13,6 +13,8 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 | Section | Start here |
 |---------|------------|
 | 🧭 **Developer Quick Start** | [Set up your environment and reach a first build](https://github.com/Bforartists/Bforartists/wiki/Developer-Quick-Start) |
+| 🚀 **Become a Developer** | [Register, get access, land your first pull request](https://github.com/Bforartists/Bforartists/wiki/Become-a-Developer) |
+| 🧠 **Git Workflow & Know-How** | [Branches, commits, PR titles, labels and commands](https://github.com/Bforartists/Bforartists/wiki/Git-Workflow) |
 | 🏗️ **Building Bforartists** | [Build hub: platforms, `make` targets, build flow](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists) |
 | 🧰 **Dependencies & GPU Setup** | [Choose and install CUDA / HIP / OptiX](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup) |
 | 🔧 **Troubleshooting** | [Common build, LFS and merge problems](https://github.com/Bforartists/Bforartists/wiki/Troubleshooting) |
@@ -82,6 +84,8 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 
 | Page | Description |
 |------|-------------|
+| 🚀 [Become a Developer](https://github.com/Bforartists/Bforartists/wiki/Become-a-Developer) | Register, welcome package, repositories and the task workflow |
+| 🧠 [Git Workflow & Know-How](https://github.com/Bforartists/Bforartists/wiki/Git-Workflow) | Gitflow, commit/PR titles, type labels and command reference |
 | 🤝 [Contributing](https://github.com/Bforartists/Bforartists/wiki/Contributing) | How to get involved, report bugs and be credited |
 | 📜 [Development Guide of Conduct, Rules and Guidelines](https://github.com/Bforartists/Bforartists/wiki/Development-Guide-of-Conduct,-Rules-and-Guidelines) | Community rules for contributors |
 | 🐛 [Bug Reporting Guide](https://github.com/Bforartists/Bforartists/wiki/Bug-reporting-guide) | What to include in a bug report |
@@ -100,7 +104,7 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 
 | Metric | Value |
 |--------|-------|
-| 📄 Wiki pages | 27 |
+| 📄 Wiki pages | 29 |
 | 🖥️ Documented build platforms | 2 (Windows, Rocky8 / RHEL Linux) |
 | ⚙️ GPU backends | 3 (CUDA, HIP, OptiX) |
 | 🔀 Merge cadence | Recommended at least once a week |
