@@ -85,20 +85,65 @@ sudo ldconfig
 
 ## Windows
 
+### 1. Check an existing HIP compiler first
+
+If HIP is already installed, confirm the compiler and version before reinstalling:
+
+```pwsh
+hipcc --version
+```
+
+### 2. Download and install the HIP SDK
+
 1. Download the HIP SDK installer from AMD: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html
-2. Double-click the installer.
-3. Set the install location to a path **without spaces** (for example `C:\ROCm`) — **very important**.
-4. Install [Scoop](https://scoop.sh/) (needed to install `perl`, which the HIP compiler requires), using PowerShell:
+2. Download the AMD **HIP-RT** optimized SDK as well (for hardware ray tracing): https://gpuopen.com/hiprt/
+3. Extract/install to a path whose folder name has **no spaces** — for example `C:\AMD\hip` or `C:\ROCm`.
+
+### 3. Set the environment variables
+
+Add the HIP `bin` folder to the **user** `PATH`:
+
+```
+PATH = C:\AMD\hip\bin
+```
+
+Add the following **system** variables (adapt the path to your install):
+
+```
+HIP_PATH    = C:\AMD\hip\
+HIP_PATH_64 = C:\AMD\hip\
+Path        = C:\AMD\hip\bin\
+```
+
+### 4. Install perl (required by the HIP compiler)
+
+Install [Scoop](https://scoop.sh/), then `perl`:
 
 ```pwsh
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
+scoop install perl
 ```
 
-5. Install perl:
+> ⚠️ The spaces-in-path rule and the `perl` requirement are the two things that most often break a Windows HIP build.
 
-```pwsh
-scoop install perl
+---
+
+## HIP-RT (hardware ray tracing) — a separate SDK
+
+**HIP-RT is *not* bundled with the ROCm / HIP SDK.** It is a separate ray-tracing library published by AMD on GPUOpen, with its own licence, that *depends on* HIP (ROCm 5.7+).
+
+- Download: https://gpuopen.com/hiprt/ (latest: v3.0.9ba63f3, Aug 2025)
+- Source: https://github.com/GPUOpen-LibrariesAndSDKs/HIPRT
+
+In the Bforartists build:
+
+- The release config enables it: `WITH_CYCLES_DEVICE_HIPRT = ON`.
+- The **build environment fetches and builds HIP-RT automatically** (`build_files/build_environment/cmake/hiprt.cmake`, pinned commit + the `hiprt_rocm7_support.diff` patch), so `make deps` users don't need to do anything.
+- When building against **precompiled libraries**, point the build at the SDK if it isn't found. `FindHIPRT.cmake` searches, in order: `HIPRT_ROOT_DIR` → `$ENV{HIPRT_ROOT_DIR}` → `$ENV{HIP_PATH}` → `/opt/lib/hiprt`.
+
+```bash
+BUILD_CMAKE_ARGS="-DHIPRT_ROOT_DIR=/path/to/hiprt" make release
 ```
 
 ---

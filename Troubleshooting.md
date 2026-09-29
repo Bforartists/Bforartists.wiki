@@ -72,7 +72,8 @@ See [Changing the Default Theme](https://github.com/Bforartists/Bforartists/wiki
 
 - **Windows HIP**: install to a path **without spaces** (e.g. `C:\ROCm`) — this is critical. `perl` is required by the HIP compiler; install it via [Scoop](https://scoop.sh/). See [Installing the HIP SDK](https://github.com/Bforartists/Bforartists/wiki/Installing-HIP-SDK).
 - **Cycles GPU build**: make sure the toolkit `*_ROOT_DIR` (e.g. `OPTIX_ROOT_DIR`) is passed to `make`.
-- **Toolkit versions**: official builds use CUDA 13.4.1 (12.9.1 also built), HIP 7.2 Linux / 7.1 Windows, and OptiX 8.0.0. See [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup).
+- **Intel oneAPI / OCLOC**: set `OCLOC_INSTALL_DIR` to the **`bin`** folder (not the version root) and enable `WITH_CYCLES_DEVICE_ONEAPI` + `WITH_CYCLES_ONEAPI_BINARIES`. See [Installing the Intel oneAPI OCLOC](https://github.com/Bforartists/Bforartists/wiki/Installing-OCLOC-oneAPI).
+- **Toolkit versions**: official builds use CUDA 13.4.1 (12.9.1 also built), HIP 7.2 Linux / 7.1 Windows, OptiX 8.0.0 and OCLOC 101.8424. See [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup).
 
 See [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup).
 

@@ -16,6 +16,7 @@ Bforartists uses OptiX **8.0.0**, which is also the minimum the Cycles build acc
 ## Install (Linux)
 
 1. Download the OptiX SDK for Linux from Nvidia: https://developer.nvidia.com/optix/downloads
+   - Legacy versions (including 8.0.x): https://developer.nvidia.com/designworks/optix/downloads/legacy
 2. Open a terminal in the download folder.
 3. Make the self-extracting script executable and run it:
 

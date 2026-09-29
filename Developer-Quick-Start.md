@@ -38,6 +38,7 @@ Optional GPU acceleration for Cycles rendering:
 | 🟩 **CUDA** | [Installing the CUDA Toolkit](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-Toolkit) |
 | 🟥 **HIP** | [Installing the HIP SDK (ROCm)](https://github.com/Bforartists/Bforartists/wiki/Installing-HIP-SDK) |
 | 🟦 **OptiX** | [Installing the OptiX SDK](https://github.com/Bforartists/Bforartists/wiki/Installing-OptiX-SDK) |
+| 🔵 **oneAPI (Intel)** | [Installing the Intel oneAPI OCLOC](https://github.com/Bforartists/Bforartists/wiki/Installing-OCLOC-oneAPI) |
 
 See [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup) for which version to choose.
 

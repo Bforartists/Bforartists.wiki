@@ -27,7 +27,7 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 |----------|-------|-------|
 | 🪟 **Windows 10 / 11** | [Building Bforartists on Windows](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists-on-Windows) | Joint Bforartists + Blender development environment |
 | 🐧 **Rocky 8 / RHEL** | [Building on Rocky8 Linux](https://github.com/Bforartists/Bforartists/wiki/Building-a-Bforartists-(or-Blender)-3.5-release-build-on-Rocky8-Linux) | Release build with CUDA, OptiX and HIP |
-| ⚙️ **GPU backends** | [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup) | CUDA 13.4.1 / 12.9.1, HIP SDK 7.2 / 7.1, OptiX 8.0.0 |
+| ⚙️ **GPU backends** | [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup) | CUDA 13.4.1 / 12.9.1, HIP SDK 7.2 / 7.1, OptiX 8.0.0, oneAPI OCLOC 101.8424 |
 
 > 💡 New here? Read the [Developer Quick Start](https://github.com/Bforartists/Bforartists/wiki/Developer-Quick-Start) first, then follow the guide for your platform.
 
@@ -59,6 +59,7 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 | 🟩 [Installing the CUDA Toolkit](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-Toolkit) | CUDA toolkit only — no driver, no Nvidia GPU needed |
 | 🟥 [Installing the HIP SDK (ROCm)](https://github.com/Bforartists/Bforartists/wiki/Installing-HIP-SDK) | AMD HIP SDK on Ubuntu, Fedora/RHEL/Rocky and Windows |
 | 🟦 [Installing the OptiX SDK](https://github.com/Bforartists/Bforartists/wiki/Installing-OptiX-SDK) | OptiX SDK installation on Linux |
+| 🔵 [Installing the Intel oneAPI OCLOC](https://github.com/Bforartists/Bforartists/wiki/Installing-OCLOC-oneAPI) | Intel oneAPI offline compiler for Cycles oneAPI binaries |
 
 ### 📦 Packaging & Release
 
@@ -99,9 +100,9 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 
 | Metric | Value |
 |--------|-------|
-| 📄 Wiki pages | 24 |
+| 📄 Wiki pages | 25 |
 | 🖥️ Documented build platforms | 2 (Windows, Rocky8 / RHEL Linux) |
-| ⚙️ GPU backends | 3 (CUDA, HIP, OptiX) |
+| ⚙️ GPU backends | 4 (CUDA, HIP, OptiX, oneAPI) |
 | 🔀 Merge cadence | Recommended at least once a week |
 
 ---
