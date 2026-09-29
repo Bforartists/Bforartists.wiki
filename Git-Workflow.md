@@ -71,13 +71,13 @@ Free reign — commits are **squashed** on merge. Or, conventionally:
 
 | Tag | Use for |
 |-----|---------|
-| **Fix** | Bug fixes |
-| **Clean** | Cleanup / refactor |
-| **Feat** | New features |
-| **Icon** | Icon work |
-| **Theme** | Theme changes |
-| **Asset** | Asset changes |
-| **Merge** | Merge commits |
+| **Fix:** | Bug fixes |
+| **Clean:** | Cleanup / refactor |
+| **Feat:** | New features |
+| **Icon:** | Icon work |
+| **Theme:** | Theme changes |
+| **Asset:** | Asset changes |
+| **Merge:** | Merge commits |
 
 ---
 
