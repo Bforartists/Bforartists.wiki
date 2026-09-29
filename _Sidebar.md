@@ -14,7 +14,10 @@
   - 🟦 [Installing the OptiX SDK](https://github.com/Bforartists/Bforartists/wiki/Installing-OptiX-SDK)
   - 🔵 [Installing the Intel oneAPI OCLOC](https://github.com/Bforartists/Bforartists/wiki/Installing-OCLOC-oneAPI)
 - 📦 **Packaging & Release**
-  - 📦 [AppImage on Linux](https://github.com/Bforartists/Bforartists/wiki/How-to-create-an-AppImage-on-Linux)
+  - 🚀 [Releasing Bforartists](https://github.com/Bforartists/Bforartists/wiki/Releasing-Bforartists)
+  - 🐧 [Building Linux Packages](https://github.com/Bforartists/Bforartists/wiki/Building-Linux-Packages)
+  - 🍎 [Building Bforartists on macOS](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists-on-macOS)
+  - 📦 [Updating the Flatpak](https://github.com/Bforartists/Bforartists/wiki/Updating-the-Flatpak)
   - 🪟 [MSIX for the Windows Store](https://github.com/Bforartists/Bforartists/wiki/How-to-create-a-.msix-file-for-the-Windows-Store)
   - 📚 [Preparing Documentation for a Release](https://github.com/Bforartists/Bforartists/wiki/How-to-prepare-documentation-for-a-release)
 - 🔧 **Maintenance**

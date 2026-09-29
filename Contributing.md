@@ -14,7 +14,7 @@ Bforartists is built by volunteers. Whether you write code, package builds, tran
 | 🧠 **Git conventions** | [Git Workflow & Know-How](https://github.com/Bforartists/Bforartists/wiki/Git-Workflow) |
 | 💻 **Code** | Clone the [Bforartists repository](https://github.com/Bforartists/Bforartists) and follow [Developer Quick Start](https://github.com/Bforartists/Bforartists/wiki/Developer-Quick-Start) |
 | 🔀 **Maintenance / merges** | [Merging Blender into Bforartists](https://github.com/Bforartists/Bforartists/wiki/Maintenance-Merging-Blender-into-Bforartists) |
-| 📦 **Packaging** | [AppImage](https://github.com/Bforartists/Bforartists/wiki/How-to-create-an-AppImage-on-Linux) · [MSIX](https://github.com/Bforartists/Bforartists/wiki/How-to-create-a-.msix-file-for-the-Windows-Store) |
+| 📦 **Packaging** | [Releasing Bforartists](https://github.com/Bforartists/Bforartists/wiki/Releasing-Bforartists) · [Linux packages](https://github.com/Bforartists/Bforartists/wiki/Building-Linux-Packages) · [MSIX](https://github.com/Bforartists/Bforartists/wiki/How-to-create-a-.msix-file-for-the-Windows-Store) |
 | 📚 **Documentation** | [Preparing Documentation for a Release](https://github.com/Bforartists/Bforartists/wiki/How-to-prepare-documentation-for-a-release) |
 | 🐛 **Bug reports** | [Bug Reporting Guide](https://github.com/Bforartists/Bforartists/wiki/Bug-reporting-guide) |
 | 🎨 **Art / splash screens** | See the [Credits Page](https://github.com/Bforartists/Bforartists/wiki/Bforartists-Credits-page) for how credits are given |

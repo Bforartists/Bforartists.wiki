@@ -1,4 +1,4 @@
-# Bforartists Developer Wiki
+﻿# Bforartists Developer Wiki
 
 > **Building, packaging and maintaining the artist-friendly fork of Blender**
 
@@ -17,6 +17,7 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 | 🧠 **Git Workflow & Know-How** | [Branches, commits, PR titles, labels and commands](https://github.com/Bforartists/Bforartists/wiki/Git-Workflow) |
 | 🏗️ **Building Bforartists** | [Build hub: platforms, `make` targets, build flow](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists) |
 | 🧰 **Dependencies & GPU Setup** | [Choose and install CUDA / HIP / OptiX](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup) |
+| 🚀 **Releasing Bforartists** | [The master release checklist](https://github.com/Bforartists/Bforartists/wiki/Releasing-Bforartists) |
 | 🔧 **Troubleshooting** | [Common build, LFS and merge problems](https://github.com/Bforartists/Bforartists/wiki/Troubleshooting) |
 
 ---
@@ -26,7 +27,9 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 | Platform | Guide | Notes |
 |----------|-------|-------|
 | 🪟 **Windows 10 / 11** | [Building Bforartists on Windows](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists-on-Windows) | Joint Bforartists + Blender development environment |
-| 🐧 **Rocky 8 / RHEL** | [Building on Rocky8 Linux](https://github.com/Bforartists/Bforartists/wiki/Building-a-Bforartists-(or-Blender)-3.5-release-build-on-Rocky8-Linux) | Release build with CUDA, OptiX and HIP |
+| 🐧 **Linux** | [Building Linux Packages](https://github.com/Bforartists/Bforartists/wiki/Building-Linux-Packages) | `.deb`, `.tar.xz` and `.AppImage` packaging |
+| 🍎 **macOS** | [Building Bforartists on macOS](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists-on-macOS) | Intel / Apple Silicon release build |
+| 🐧 **Rocky 8 / RHEL** | [Building on Rocky8 Linux](https://github.com/Bforartists/Bforartists/wiki/Building-a-Bforartists-(or-Blender)-3.5-release-build-on-Rocky8-Linux) | Package install and release build |
 | ⚙️ **GPU backends** | [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup) | CUDA 13.4.1 / 12.9.1, HIP SDK 7.2 / 7.1, OptiX 8.0.0, oneAPI OCLOC 101.8424 |
 
 > 💡 New here? Read the [Developer Quick Start](https://github.com/Bforartists/Bforartists/wiki/Developer-Quick-Start) first, then follow the guide for your platform.
@@ -65,7 +68,10 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 
 | Page | Description |
 |------|-------------|
-| 📦 [AppImage on Linux](https://github.com/Bforartists/Bforartists/wiki/How-to-create-an-AppImage-on-Linux) | Build an AppImage from a release tarball |
+| 🚀 [Releasing Bforartists](https://github.com/Bforartists/Bforartists/wiki/Releasing-Bforartists) | The master release checklist (version, notes, GitHub, website) |
+| 🐧 [Building Linux Packages](https://github.com/Bforartists/Bforartists/wiki/Building-Linux-Packages) | Build the `.deb`, `.tar.xz` and `.AppImage` |
+| 🍎 [Building Bforartists on macOS](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists-on-macOS) | Intel / Apple Silicon macOS build |
+| 📦 [Updating the Flatpak](https://github.com/Bforartists/Bforartists/wiki/Updating-the-Flatpak) | Publish a release to Flathub |
 | 🪟 [MSIX for the Windows Store](https://github.com/Bforartists/Bforartists/wiki/How-to-create-a-.msix-file-for-the-Windows-Store) | Create a `.msix` package for the Windows Store |
 | 📚 [Preparing Documentation for a Release](https://github.com/Bforartists/Bforartists/wiki/How-to-prepare-documentation-for-a-release) | Freeze, compile and upload release documentation |
 
@@ -102,8 +108,9 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 
 | Metric | Value |
 |--------|-------|
-| 📄 Wiki pages | 27 |
-| 🖥️ Documented build platforms | 2 (Windows, Rocky8 / RHEL Linux) |
+| 📄 Wiki pages | 30 |
+| 🖥️ Documented build platforms | 3 (Windows, Linux, macOS) |
+| 📦 Release targets | 5 (Windows installer/ZIP/MSIX, Linux deb/tar/AppImage, macOS, Flatpak) |
 | ⚙️ GPU backends | 4 (CUDA, HIP, OptiX, oneAPI) |
 | 🔀 Merge cadence | Recommended at least once a week |
 

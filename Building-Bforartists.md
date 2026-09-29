@@ -59,7 +59,7 @@ graph LR
 ## Where the build goes
 
 - By default `make` writes the build and project files to **`../build_<platform>`**, and the executable lands in **`../build_<platform>/bin`**.
-- A release build also produces a package source folder (e.g. `build_linux_release`) that can be turned into `.tar.gz`, `.zip` or [AppImage](https://github.com/Bforartists/Bforartists/wiki/How-to-create-an-AppImage-on-Linux).
+- A release build also produces a package source folder (e.g. `build_linux_release`) that can be turned into `.tar.gz`, `.zip` or [`.deb` / `.tar.xz` / `.AppImage`](https://github.com/Bforartists/Bforartists/wiki/Building-Linux-Packages).
 
 ---
 
@@ -95,6 +95,9 @@ See [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/D
 
 ## Related
 
+- 🚀 [Releasing Bforartists](https://github.com/Bforartists/Bforartists/wiki/Releasing-Bforartists) — the full release checklist
+- 🐧 [Building Linux Packages](https://github.com/Bforartists/Bforartists/wiki/Building-Linux-Packages) — `.deb`, `.tar.xz`, `.AppImage`
+- 🍎 [Building Bforartists on macOS](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists-on-macOS)
 - 🎨 [Changing the Default Theme](https://github.com/Bforartists/Bforartists/wiki/How-to-Change-the-Default-Theme) — recompiling theme presets
 - 📜 [Batch Script Rendering (Windows)](https://github.com/Bforartists/Bforartists/wiki/Batch-Script-Rendering-Windows) — headless rendering from a `.bat` file
 - 🔧 [Troubleshooting](https://github.com/Bforartists/Bforartists/wiki/Troubleshooting) — when the build fails
