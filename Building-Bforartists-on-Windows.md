@@ -1,3 +1,5 @@
+> 📝 *Formerly titled `Setting up a full‐fledged Bforartists and Blender joint development environment on Windows for merging and release` (contained a non-ASCII hyphen) — renamed to a Windows-safe page title.*
+
 If you are developing Bforartists, chances are, you also have Blender source code (for checking bug in Blender master, merging `addons`, `addons_contrib`, `locale` and `tools` folder, etc...), so this guide shows you how to setup a "joint" development environment to reduce storage and internet bandwidth usage
 
 Some of the content here is from

@@ -1,0 +1,34 @@
+- 🏠 [Home](https://github.com/Bforartists/Bforartists/wiki/Home)
+- 🚀 **Getting Started**
+  - 🧭 [Developer Quick Start](https://github.com/Bforartists/Bforartists/wiki/Developer-Quick-Start)
+  - 🏗️ [Building Bforartists](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists)
+  - 🧰 [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup)
+- 🏗️ **Building**
+  - 🪟 [Building Bforartists on Windows](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists-on-Windows)
+  - 🐧 [Building on Rocky8 Linux](https://github.com/Bforartists/Bforartists/wiki/Building-a-Bforartists-(or-Blender)-3.5-release-build-on-Rocky8-Linux)
+  - 🎨 [Changing the Default Theme](https://github.com/Bforartists/Bforartists/wiki/How-to-Change-the-Default-Theme)
+  - 📜 [Batch Script Rendering (Windows)](https://github.com/Bforartists/Bforartists/wiki/Batch-Script-Rendering-Windows)
+- ⚙️ **GPU & Dependencies**
+  - 🟩 [CUDA 11.4.1 Toolkit (Linux)](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Linux)
+  - 🟩 [CUDA 11.4.1 Toolkit (Windows)](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-11.4.1-Toolkit-only-(no-driver,-no-Nvidia-GPU-needed)-Windows)
+  - 🟩 [CUDA 12.8 (Ubuntu 24.04)](https://github.com/Bforartists/Bforartists/wiki/How-to-install-CUDA-12.8-on-Ubuntu-24.04)
+  - 🟥 [HIP SDK 5.3.2 (Fedora Linux 38)](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-5.3.2-Fedora-Linux-38)
+  - 🟥 [HIP SDK 6.4.3 (Ubuntu 24.04)](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-6.4.3-on-Ubuntu-24.04)
+  - 🟥 [HIP 5.3.2 Compiler (Linux)](https://github.com/Bforartists/Bforartists/wiki/Install-HIP-5.3.2-Compiler-Linux)
+  - 🪟 [HIP SDK on Windows](https://github.com/Bforartists/Bforartists/wiki/How-to-install-HIP-SDK-on-Windows)
+  - 🟦 [OptiX 7.3 (Linux)](https://github.com/Bforartists/Bforartists/wiki/Install-OptiX-7.3-on-Linux)
+- 📦 **Packaging & Release**
+  - 📦 [AppImage on Linux](https://github.com/Bforartists/Bforartists/wiki/How-to-create-an-AppImage-on-Linux)
+  - 🪟 [MSIX for the Windows Store](https://github.com/Bforartists/Bforartists/wiki/How-to-create-a-.msix-file-for-the-Windows-Store)
+  - 📚 [Preparing Documentation for a Release](https://github.com/Bforartists/Bforartists/wiki/How-to-prepare-documentation-for-a-release)
+- 🔧 **Maintenance**
+  - 🔀 [Merging Blender into Bforartists](https://github.com/Bforartists/Bforartists/wiki/Maintenance-Merging-Blender-into-Bforartists)
+  - 🐛 [Troubleshooting](https://github.com/Bforartists/Bforartists/wiki/Troubleshooting)
+- 🤝 **Contributing & Community**
+  - 🤝 [Contributing](https://github.com/Bforartists/Bforartists/wiki/Contributing)
+  - 📜 [Development Guide of Conduct, Rules and Guidelines](https://github.com/Bforartists/Bforartists/wiki/Development-Guide-of-Conduct,-Rules-and-Guidelines)
+  - 🐛 [Bug Reporting Guide](https://github.com/Bforartists/Bforartists/wiki/Bug-reporting-guide)
+  - 🏅 [Credits Page](https://github.com/Bforartists/Bforartists/wiki/Bforartists-Credits-page)
+- 🗄️ **Archived**
+  - 🗄️ [Building on Debian 10 with CUDA and OptiX](https://github.com/Bforartists/Bforartists/wiki/Archived-Building-on-Debian-10-with-CUDA-and-OptiX)
+  - 🗄️ [Installing CUDA 11.1 Toolkit (Ubuntu 20.04)](https://github.com/Bforartists/Bforartists/wiki/Archived-Installing-CUDA-11.1-Toolkit-Ubuntu-20.04)

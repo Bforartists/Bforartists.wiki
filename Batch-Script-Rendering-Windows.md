@@ -1,3 +1,5 @@
+> 📝 *Formerly titled `Batch Script Rendering ‐ Windows` (contained a non-ASCII hyphen) — renamed to a Windows-safe page title.*
+
 To render multiple files and multiple scenes using a script, use this template.
 
 1. Copy and paste the code below into a text editor

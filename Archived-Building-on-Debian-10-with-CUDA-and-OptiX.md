@@ -1,3 +1,5 @@
+> 🗄️ *Archived. Formerly titled `*ARCHIVED*: Building on Debian 10 with CUDA and Optix (no Nvidia GPU needed)`.*
+
 # Make sure you have enough storage in both home and root partitions
 1.8 GB source + 4 GB SVN libraries and tests + 4 GB build folder (about double for debug build) + ~100 MB CUDA and Optix
 

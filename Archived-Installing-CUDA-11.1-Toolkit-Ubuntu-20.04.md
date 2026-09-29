@@ -1,3 +1,5 @@
+> 🗄️ *Archived. Formerly titled `*ARCHIVED*: Installing CUDA 11.1 Toolkit only (no driver, no Nvidia GPU needed) Ubuntu 20.04`.*
+
 Sum up, see below for details
 ```
 sudo apt install -y software-properties-common wget
