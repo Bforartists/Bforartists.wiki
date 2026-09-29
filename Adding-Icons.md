@@ -4,7 +4,7 @@
 
 Bforartists uses SVG icons, compiled into the executable at build time. Adding one takes an SVG file plus **two small registration edits**.
 
-> 📐 **Icon size:** icons are **SVG (vector)**, and are usually authored at **1500 × 1500 px**. The SVG scales cleanly, so this is a drawing canvas — not a hard raster limit.
+> 📐 **Icon size:** icons are **SVG (vector)**, and are usually authored at **1500 × 1500 px**. The SVG scales cleanly, so this is a drawing canvas — not a hard raster limit. But icons usually default to 16px as a default drawing size.
 
 ---
 
@@ -15,12 +15,11 @@ Keep these rules in mind when drawing a new icon (in Inkscape, Illustrator, etc.
 1. **Form first.** Aim for a clear **target form / silhouette** — it must be readable at small sizes. Then apply color, then line (the Bforartists line weight is around **50 px** at the 1500 px canvas).
 2. **Secondary element.** If the icon needs a modifier, put a **secondary icon at roughly 30–40 % size in the bottom-right** corner.
 3. **Base on existing icons.** Don't start from zero — copy an existing icon of the same family and adapt it. This keeps stroke, proportions, and style consistent.
-4. **Use the color coding.** Match the established palette. Look at the existing icons for reference:
+4. **Use the contextual color coding.** Match the established palette. Look at the existing icons for reference:
 
    ```
    release/datafiles/icons_svg/
    ```
-   There are dedicated color icons too (e.g. `color_red`, `color_green`, `color_blue`, `color_tag`) — reuse them rather than inventing new colors.
 
 > 📄 A full visual walkthrough is in the official tutorial:
 > **[Icontutorial Inkscape (PDF)](https://www.bforartists.de/data/tuts/Icontutorial_Inskcape_1_and_higher.pdf)**
@@ -33,8 +32,8 @@ There are two kinds of icon:
 
 | Kind | Macro | Behaviour |
 |------|-------|-----------|
-| **Monochrome** | `DEF_ICON(NAME)` | Tinted by the theme — follows the UI text color. Best for most UI icons. |
-| **Color** | `DEF_ICON_COLOR(NAME)` | Drawn in its own colors, ignoring the theme tint. Use for color-coded icons (collection colors, VSE color tags, etc.). |
+| **Monochrome** | `DEF_ICON(NAME)` | Tinted by the theme — follows the UI text color. Best for most UI icons. This is a Blender default and usually should be used sparingly in Bforartists|
+| **Color** | `DEF_ICON_COLOR(NAME)` | Drawn in its own colors, ignoring the theme tint. Use for color-coded icons (collection colors, VSE color tags, etc.). But must be designed with light and dark in mind. |
 
 ---
 
