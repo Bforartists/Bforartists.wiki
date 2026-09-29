@@ -53,6 +53,7 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 | 🪟 [Building Bforartists on Windows](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists-on-Windows) | Joint Bforartists and Blender dev environment on Windows |
 | 🐧 [Building on Rocky8 Linux](https://github.com/Bforartists/Bforartists/wiki/Building-a-Bforartists-(or-Blender)-3.5-release-build-on-Rocky8-Linux) | Package install and release build on Rocky8 / RHEL |
 | 🎨 [Changing the Default Theme](https://github.com/Bforartists/Bforartists/wiki/How-to-Change-the-Default-Theme) | Recompile the default theme preset safely |
+| 🎨 [Adding & Designing Icons](https://github.com/Bforartists/Bforartists/wiki/Adding-Icons) | Design an SVG icon and register it in the build |
 | 📜 [Batch Script Rendering (Windows)](https://github.com/Bforartists/Bforartists/wiki/Batch-Script-Rendering-Windows) | Render multiple files and scenes from a `.bat` script |
 
 ### ⚙️ GPU & Dependencies
@@ -108,7 +109,7 @@ This wiki is for **developers and maintainers**. It collects what you need to do
 
 | Metric | Value |
 |--------|-------|
-| 📄 Wiki pages | 30 |
+| 📄 Wiki pages | 31 |
 | 🖥️ Documented build platforms | 3 (Windows, Linux, macOS) |
 | 📦 Release targets | 5 (Windows installer/ZIP/MSIX, Linux deb/tar/AppImage, macOS, Flatpak) |
 | ⚙️ GPU backends | 4 (CUDA, HIP, OptiX, oneAPI) |
