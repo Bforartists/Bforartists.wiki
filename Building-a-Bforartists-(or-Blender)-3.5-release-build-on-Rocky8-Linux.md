@@ -1,3 +1,5 @@
+> ⚠️ **Version note:** this is a legacy 3.5-era guide. Current Bforartists requires **GCC 14.0+** (official builds use 14.2), so use `gcc-toolset-14` rather than `gcc-toolset-11` where it appears below. See [Building Bforartists](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists#compiler-versions).
+
 Steps marked with * usually only need to be done once
 
 ## Install packages*

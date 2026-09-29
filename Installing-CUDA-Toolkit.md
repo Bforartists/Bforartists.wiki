@@ -80,6 +80,44 @@ For 13.x, use the matching repo and `cuda-toolkit-13-x` package from the [CUDA T
 
 ---
 
+## Enable CUDA in the build
+
+CUDA binaries are controlled by:
+
+```
+WITH_CYCLES_CUDA_BINARIES=ON
+```
+
+To speed up the build, restrict `CYCLES_CUDA_BINARIES_ARCH` to only the architecture of your own GPU (see the [CUDA GPU list](https://developer.nvidia.com/cuda-gpus)). The default list is broad (`sm_50 … sm_120`).
+
+---
+
+## Incompatible compilers
+
+Very new GCC versions may not yet be compatible with the CUDA toolkit — for example, CUDA 12 was not initially compatible with GCC 13. Use an older GCC for the CUDA build:
+
+```bash
+make CC=gcc-12 CPP=g++-12 CXX=g++-12 LD=g++-12
+```
+
+---
+
+## Debug builds
+
+AddressSanitizer interferes with CUDA availability and can cause CUDA errors on initialization. Disable it for debug builds that use CUDA:
+
+```
+WITH_COMPILER_ASAN=OFF
+```
+
+---
+
+## Cross-reference
+
+The [Blender Developer Handbook — Cycles GPU binaries](https://developer.blender.org/docs/handbook/building_blender/cycles_gpu_binaries/#nvidia) documents the same `WITH_CYCLES_CUDA_BINARIES` flag and the compiler-compatibility caveat. Note the public handbook still lists "CUDA Toolkit 11 or 12"; the Bforartists source builds **12 and 13** (default major 13), so follow the version table above.
+
+---
+
 ## Related
 
 - ⚙️ [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup)

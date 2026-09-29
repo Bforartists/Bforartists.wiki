@@ -72,7 +72,9 @@ See [Changing the Default Theme](https://github.com/Bforartists/Bforartists/wiki
 
 - **Windows HIP**: install to a path **without spaces** (e.g. `C:\ROCm`) — this is critical. `perl` is required by the HIP compiler; install it via [Scoop](https://scoop.sh/). See [Installing the HIP SDK](https://github.com/Bforartists/Bforartists/wiki/Installing-HIP-SDK).
 - **Cycles GPU build**: make sure the toolkit `*_ROOT_DIR` (e.g. `OPTIX_ROOT_DIR`) is passed to `make`.
-- **Intel oneAPI / OCLOC**: set `OCLOC_INSTALL_DIR` to the **`bin`** folder (not the version root) and enable `WITH_CYCLES_DEVICE_ONEAPI` + `WITH_CYCLES_ONEAPI_BINARIES`. See [Installing the Intel oneAPI OCLOC](https://github.com/Bforartists/Bforartists/wiki/Installing-OCLOC-oneAPI).
+- **CUDA vs new GCC**: very new GCC versions may not be compatible with the CUDA toolkit. Build with an older GCC: `make CC=gcc-12 CPP=g++-12 CXX=g++-12 LD=g++-12`.
+- **CUDA + AddressSanitizer**: ASAN interferes with CUDA and can cause errors on initialization. Set `WITH_COMPILER_ASAN=OFF` for debug builds.
+- **Intel oneAPI / OCLOC**: set `OCLOC_INSTALL_DIR` to the **`bin`** folder (not the version root) — or place `ocloc` in `<libdir>\win64_vc15\dpcpp\lib\ocloc` — and enable `WITH_CYCLES_DEVICE_ONEAPI` + `WITH_CYCLES_ONEAPI_BINARIES`. See [Installing the Intel oneAPI OCLOC](https://github.com/Bforartists/Bforartists/wiki/Installing-OCLOC-oneAPI).
 - **Toolkit versions**: official builds use CUDA 13.4.1 (12.9.1 also built), HIP 7.2 Linux / 7.1 Windows, OptiX 8.0.0 and OCLOC 101.8424. See [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup).
 
 See [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup).

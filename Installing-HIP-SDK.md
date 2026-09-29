@@ -129,6 +129,21 @@ scoop install perl
 
 ---
 
+## Enable HIP in the build
+
+HIP kernels are controlled by:
+
+```
+WITH_CYCLES_HIP_BINARIES=ON
+WITH_CYCLES_DEVICE_HIPRT=ON   # hardware ray tracing (see HIP-RT below)
+```
+
+To speed up the build, restrict `CYCLES_HIP_BINARIES_ARCH` to only your GPU's architecture (see the [LLVM AMDGPU processor list](https://llvm.org/docs/AMDGPUUsage.html#processors)). The default list is broad (`gfx1010 … gfx1201`).
+
+> 📖 The [Blender Developer Handbook — AMD](https://developer.blender.org/docs/handbook/building_blender/cycles_gpu_binaries/#amd) documents the same flags. For its buildbot Rocky Linux example it uses a ROCm 6.1.3 repo with `hipcc hip-devel rocm-llvm rocm-core rocm-device-libs`; Bforartists pins newer HIP (7.2 Linux / 7.1 Windows), so prefer the version table above.
+
+---
+
 ## HIP-RT (hardware ray tracing) — a separate SDK
 
 **HIP-RT is *not* bundled with the ROCm / HIP SDK.** It is a separate ray-tracing library published by AMD on GPUOpen, with its own licence, that *depends on* HIP (ROCm 5.7+).

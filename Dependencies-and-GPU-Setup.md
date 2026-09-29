@@ -17,6 +17,8 @@ Most of Bforartists (and Blender) can be built **without a GPU** — the compute
 
 > 💡 Versions are pinned in `build_files/buildbot/config/blender_version.cmake` (what official builds use) and `build_files/build_environment/cmake/versions.cmake` (`RELEASE_*` reference pins).
 
+> 📖 **Cross-referenced with the [Blender Developer Handbook — Cycles GPU binaries](https://developer.blender.org/docs/handbook/building_blender/cycles_gpu_binaries/).** OptiX 8.0 and the HIP/oneAPI CMake flags match; CUDA and HIP versions here are **newer** than the public handbook because the Bforartists source tree pins them explicitly.
+
 ---
 
 ## CUDA

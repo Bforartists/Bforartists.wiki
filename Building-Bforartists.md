@@ -4,6 +4,8 @@
 
 Bforartists uses the same build system as Blender. Everything is driven by `make` targets from the repository root.
 
+> 📖 **Cross-referenced with the official [Blender Developer Handbook — Building Blender](https://developer.blender.org/docs/handbook/building_blender/).** Where the two differ, this wiki follows the Bforartists source tree.
+
 ---
 
 ## Supported platforms
@@ -38,7 +40,9 @@ graph LR
 
 | Command | Speed | Use it for |
 |---------|-------|------------|
+| `make help` | — | List all available commands |
 | `make update` | — | Download/refresh libraries, submodules and LFS files |
+| `make test` | — | Run the automated tests |
 | `make lite` | ⚡ Very fast | Getting the GUI up quickly; most dependencies disabled |
 | `make debug` | 🚀 Fast | Day-to-day development — feature-complete and quick |
 | `make release` | 🐢 Slow (GPU-heavy) | Testing GPU backends (CUDA / HIP / OptiX); long builds |
@@ -54,8 +58,25 @@ graph LR
 
 ## Where the build goes
 
-- Executables and runtime files land in the **`bin/`** folder.
+- By default `make` writes the build and project files to **`../build_<platform>`**, and the executable lands in **`../build_<platform>/bin`**.
 - A release build also produces a package source folder (e.g. `build_linux_release`) that can be turned into `.tar.gz`, `.zip` or [AppImage](https://github.com/Bforartists/Bforartists/wiki/How-to-create-an-AppImage-on-Linux).
+
+---
+
+## Compiler versions
+
+Official builds are compiled with these toolchains. This matches the [Blender Developer Handbook](https://developer.blender.org/docs/handbook/building_blender/) compiler table.
+
+| Compiler | Recommended | Minimum |
+|----------|-------------|---------|
+| 🐧 Linux GCC | 14.2.1 | 14.0.0 |
+| 🐧 Linux Clang | — | 17.0 |
+| 🍎 macOS Xcode | 26.1.1 | 16.3 |
+| 🪟 Windows Clang | 20.1.0 | 20.1.0 |
+| 🪟 Windows Visual Studio x64 | 2022 (17.14.21) | 2022 (17.14.14) |
+| 🪟 Windows Visual Studio arm64 | 2022 (17.14.23) | 2022 (17.14.23) |
+
+> 💡 CUDA is sensitive to very new GCC versions — if the CUDA build fails, pass an older compiler, e.g. `make CC=gcc-12 CPP=g++-12 CXX=g++-12 LD=g++-12`. See [Installing the CUDA Toolkit](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-Toolkit#incompatible-compilers).
 
 ---
 

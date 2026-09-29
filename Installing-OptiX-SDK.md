@@ -35,6 +35,21 @@ BUILD_CMAKE_ARGS="-DOPTIX_ROOT_DIR=/usr/local/NVIDIA-OptiX-SDK-8.0.0-linux64-x86
 
 ---
 
+## Enable OptiX in the build
+
+OptiX requires CUDA to be set up first. Then enable it and point at the SDK:
+
+```
+WITH_CYCLES_DEVICE_OPTIX=ON
+OPTIX_ROOT_DIR=/path/to/NVIDIA-OptiX-SDK-8.x.x
+```
+
+`OPTIX_ROOT_DIR` can also be set as an environment variable, or passed through `BUILD_CMAKE_ARGS`.
+
+> 📖 Matches the [Blender Developer Handbook — OptiX](https://developer.blender.org/docs/handbook/building_blender/cycles_gpu_binaries/#optix), which specifies **OptiX SDK 8.0 or newer** for Windows and Linux.
+
+---
+
 ## Related
 
 - ⚙️ [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup)
