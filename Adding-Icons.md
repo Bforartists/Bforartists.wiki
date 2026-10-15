@@ -127,5 +127,5 @@ uiDefIconBut(block, UI_BTYPE_BUT, 0, ICON_MY_NEW_ICON, x, y, w, h, NULL, 0, 0, 0
 - 📄 [Icontutorial Inkscape (PDF)](https://www.bforartists.de/data/tuts/Icontutorial_Inskcape_1_and_higher.pdf)
 - 📖 [Blender Developer Handbook — Icons](https://developer.blender.org/docs/handbook/design/toolkit/icons/)
 - 🏗️ [Building Bforartists](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists)
-- 🎨 [Changing the Default Theme](https://github.com/Bforartists/Bforartists/wiki/How-to-Change-the-Default-Theme)
+- 🎨 [Compiling Theme Changes](https://github.com/Bforartists/Bforartists/wiki/Compiling-Theme-Changes)
 - 📝 [Weekly Reports & Documentation](https://github.com/Bforartists/Bforartists/wiki/Weekly-Reports)

@@ -62,9 +62,9 @@ Large files (icons, splash screens, `.blend` assets) are stored in **Git LFS**. 
 ## 🎨 Theme problems
 
 - **Never hand-edit or hand-merge theme files** — always regenerate them.
-- If the build fails on theme code, revert `user_default_theme.c` to the incoming Blender version, compile, then regenerate the theme from `Bforartists.xml`.
+- If the build fails on theme code, revert `userdef_default_theme.c` to the incoming Blender version, compile, then regenerate the theme from `Bforartists.xml`.
 
-See [Changing the Default Theme](https://github.com/Bforartists/Bforartists/wiki/How-to-Change-the-Default-Theme).
+See [Compiling Theme Changes](https://github.com/Bforartists/Bforartists/wiki/Compiling-Theme-Changes).
 
 ---
 

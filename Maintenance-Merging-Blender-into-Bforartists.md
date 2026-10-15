@@ -132,7 +132,7 @@ python tools/utils/bforartists_merge_blender.py --week-number 39 --resume
 |-------------|----------|
 | `space_3dview.py` | Most-changed file — often easiest to revert to HEAD and **splice in** Blender's changes manually. |
 | `rna_nodetree.cc` | Always conflicts (icons in node headers vs footer) — do a **snapshot comparison** and splice. |
-| `userdef_default_theme.c` | **Never merge** — regenerate from `Bforartists.xml` (see [Changing the Default Theme](https://github.com/Bforartists/Bforartists/wiki/How-to-Change-the-Default-Theme)). |
+| `userdef_default_theme.c` | **Never merge** — regenerate from `Bforartists.xml` (see [Compiling Theme Changes](https://github.com/Bforartists/Bforartists/wiki/Compiling-Theme-Changes)). |
 | Also check | `space_squencer.py`, `space_time.py`, `space_dopesheet.py`, `space_graph.py`, `versioning_userdef.cc`, `UI_icons.hh`, build-file paths, menu order in Python interface files. |
 | Submodules / addons | Merge changes into `scripts/addons_core` and compare addons so our edits survive. |
 
@@ -166,4 +166,4 @@ If you need to do the merge by hand — or want the detailed LFS-bias PowerShell
 - 📝 [Weekly Reports & Documentation](https://github.com/Bforartists/Bforartists/wiki/Weekly-Reports) — report what changed and document it for users
 - 🧠 [Git Workflow & Know-How](https://github.com/Bforartists/Bforartists/wiki/Git-Workflow) — branches, commits and PR conventions
 - 🔧 [Troubleshooting](https://github.com/Bforartists/Bforartists/wiki/Troubleshooting) — build, LFS and merge problems
-- 🎨 [Changing the Default Theme](https://github.com/Bforartists/Bforartists/wiki/How-to-Change-the-Default-Theme) — regenerating theme files after a merge
+- 🎨 [Compiling Theme Changes](https://github.com/Bforartists/Bforartists/wiki/Compiling-Theme-Changes) — regenerating theme files after a merge

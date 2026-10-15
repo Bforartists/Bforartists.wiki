@@ -6,7 +6,6 @@
 - 🏗️ **Building**
   - 🪟 [Building Bforartists on Windows](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists-on-Windows)
   - 🐧 [Building on Rocky8 Linux](https://github.com/Bforartists/Bforartists/wiki/Building-a-Bforartists-(or-Blender)-3.5-release-build-on-Rocky8-Linux)
-  - 🎨 [Changing the Default Theme](https://github.com/Bforartists/Bforartists/wiki/How-to-Change-the-Default-Theme)
   - 🎨 [Adding & Designing Icons](https://github.com/Bforartists/Bforartists/wiki/Adding-Icons)
   - 📜 [Batch Script Rendering (Windows)](https://github.com/Bforartists/Bforartists/wiki/Batch-Script-Rendering-Windows)
 - ⚙️ **GPU & Dependencies**
@@ -24,6 +23,7 @@
 - 🔧 **Maintenance**
   - 🔀 [Merging Blender into Bforartists](https://github.com/Bforartists/Bforartists/wiki/Maintenance-Merging-Blender-into-Bforartists)
   - 📝 [Weekly Reports & Documentation](https://github.com/Bforartists/Bforartists/wiki/Weekly-Reports)
+  - 🎨 [Compiling Theme Changes](https://github.com/Bforartists/Bforartists/wiki/Compiling-Theme-Changes)
   - 🐛 [Troubleshooting](https://github.com/Bforartists/Bforartists/wiki/Troubleshooting)
 - 🤝 **Contributing & Community**
   - 🚀 [Become a Developer](https://github.com/Bforartists/Bforartists/wiki/Become-a-Developer)
