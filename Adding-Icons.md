@@ -4,7 +4,7 @@
 
 Bforartists uses SVG icons, compiled into the executable at build time. Adding one takes an SVG file plus **two small registration edits**.
 
-> 📐 **Icon size:** icons are **SVG (vector)**, and are usually authored at **1500 × 1500 px**. The SVG scales cleanly, so this is a drawing canvas — not a hard raster limit. But icons usually default to 16px as a default drawing size.
+> 📐 **Icon size:** icons are **SVG (vector)**, and are usually authored at **1600 × 1600 px**. The SVG scales cleanly, so this is a drawing canvas — not a hard raster limit. But icons usually default to 16px as a default drawing size.
 
 ---
 
@@ -12,7 +12,7 @@ Bforartists uses SVG icons, compiled into the executable at build time. Adding o
 
 Keep these rules in mind when drawing a new icon (in Inkscape, Illustrator, etc.):
 
-1. **Form first.** Aim for a clear **target form / silhouette** — it must be readable at small sizes. Then apply color, then line (the Bforartists line weight is around **50 px** at the 1500 px canvas).
+1. **Form first.** Aim for a clear **target form / silhouette** — it must be readable at small sizes. Then apply color, then line (the Bforartists line weight is around **50 px** at the 1600 px canvas).
 2. **Secondary element.** If the icon needs a modifier, put a **secondary icon at roughly 30–40 % size in the bottom-right** corner.
 3. **Base on existing icons.** Don't start from zero — copy an existing icon of the same family and adapt it. This keeps stroke, proportions, and style consistent.
 4. **Use the contextual color coding.** Match the established palette. Look at the existing icons for reference:
@@ -113,7 +113,7 @@ uiDefIconBut(block, UI_BTYPE_BUT, 0, ICON_MY_NEW_ICON, x, y, w, h, NULL, 0, 0, 0
 
 ## 4. Checklist
 
-- [ ] SVG drawn at ~1500 × 1500 px, based on an existing icon, using the project palette
+- [ ] SVG drawn at ~1600 × 1600 px, based on an existing icon, using the project palette
 - [ ] SVG saved lowercase with underscores into `release/datafiles/icons_svg/`
 - [ ] Added `DEF_ICON_COLOR(NAME_IN_ALLCAPS)` (or `DEF_ICON`) to `UI_icons.hh` in order
 - [ ] Added `name_in_lowercase` to `SVG_FILENAMES_NOEXT` in `editors/datafiles/CMakeLists.txt` in order
