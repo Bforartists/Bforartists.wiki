@@ -6,7 +6,6 @@
 - 🏗️ **Building**
   - 🪟 [Building Bforartists on Windows](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists-on-Windows)
   - 🐧 [Building on Rocky8 Linux](https://github.com/Bforartists/Bforartists/wiki/Building-a-Bforartists-(or-Blender)-3.5-release-build-on-Rocky8-Linux)
-  - 🎨 [Adding & Designing Icons](https://github.com/Bforartists/Bforartists/wiki/Adding-Icons)
   - 📜 [Batch Script Rendering (Windows)](https://github.com/Bforartists/Bforartists/wiki/Batch-Script-Rendering-Windows)
 - ⚙️ **GPU & Dependencies**
   - 🟩 [Installing the CUDA Toolkit](https://github.com/Bforartists/Bforartists/wiki/Installing-CUDA-Toolkit)
@@ -24,7 +23,13 @@
   - 🔀 [Merging Blender into Bforartists](https://github.com/Bforartists/Bforartists/wiki/Maintenance-Merging-Blender-into-Bforartists)
   - 📝 [Weekly Reports & Documentation](https://github.com/Bforartists/Bforartists/wiki/Weekly-Reports)
   - 🎨 [Compiling Theme Changes](https://github.com/Bforartists/Bforartists/wiki/Compiling-Theme-Changes)
+  - 🎨 [Adding & Designing Icons](https://github.com/Bforartists/Bforartists/wiki/Adding-Icons)
   - 🐛 [Troubleshooting](https://github.com/Bforartists/Bforartists/wiki/Troubleshooting)
+- ☁️ **Server 2.0**
+  - 🗺️ [Server 2.0 Overview](https://github.com/Bforartists/Bforartists/wiki/Server-2.0-Overview)
+  - 📦 [Uploading Builds to the Download Server](https://github.com/Bforartists/Bforartists/wiki/Uploading-Builds-to-the-Download-Server)
+  - 🎨 [Online Essentials Asset Library](https://github.com/Bforartists/Bforartists/wiki/Online-Essentials-Asset-Library)
+  - 🗂️ [Git LFS (Self-Hosted)](https://github.com/Bforartists/Bforartists/wiki/Git-LFS-Self-Hosted)
 - 🤝 **Contributing & Community**
   - 🚀 [Become a Developer](https://github.com/Bforartists/Bforartists/wiki/Become-a-Developer)
   - 🧠 [Git Workflow & Know-How](https://github.com/Bforartists/Bforartists/wiki/Git-Workflow)
