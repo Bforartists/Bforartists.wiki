@@ -55,7 +55,36 @@ The release package must be built with the GPU toolchains enabled.
 
 ---
 
-## 2. Build the `.deb`
+## 2. Package with the repo script
+
+The repository ships `tools/utils/bforartists_package_linux.sh`, which builds all three packages from a finished `make release` build in one pass. It stages a clean `bin` first — pruning stale versioned datafiles dirs (e.g. a `5.3` dir left over after a Blender base bump) and stripping build-time binaries (`makesdna`, `makesrna`, `datatoc`, `msgfmt`, `shader_tool`, `zstd_compress`).
+
+```bash
+# .AppImage + .deb + .tar.xz into ../build_output/
+./tools/utils/bforartists_package_linux.sh all
+
+# or a single format
+./tools/utils/bforartists_package_linux.sh deb
+
+# devbuild for devbuilds.bforartists.com
+./tools/utils/bforartists_package_linux.sh tar devbuild
+```
+
+Run with `--help` for all options. Paths can be overridden via `BFA_BUILD_DIR`, `OUTPUT_DIR` and `APPIMAGETOOL`. Requirements: `appimagetool` for the AppImage, `dpkg` for the deb, `xz` for the tar.
+
+Produced filenames:
+
+| Package | Release | Devbuild (`devbuild` arg) |
+|---------|---------|---------------------------|
+| tar | `Bforartists-<version>-Linux.tar.xz` | `linux-devbuild-DD-MM-YYYY.tar.xz` |
+| deb | `bforartists_<version>.deb` | — |
+| AppImage | `Bforartists-<version>-x86_64.AppImage` | — |
+
+The sections below document the manual equivalents, kept for reference.
+
+---
+
+## 3. Build the `.deb`
 
 1. Go into the Debian control folder and bump the version in the `control` file:
 
@@ -85,7 +114,7 @@ The release package must be built with the GPU toolchains enabled.
 
 ---
 
-## 3. Build the `.tar.xz`
+## 4. Build the `.tar.xz`
 
 1. Copy the compiled `bin` contents into a pack folder, e.g.:
 
@@ -105,11 +134,11 @@ The release package must be built with the GPU toolchains enabled.
    Bforartists-#.#.#-Linux.tar.xz
    ```
 
-> 📦 The `make release` target can also emit a `.tar.gz`/`.zip` directly via `cpack -G TGZ` / `cpack -G ZIP` in the release build folder.
+> 📦 `make package_archive` in the build folder produces the same thing — a flat `.tar.xz` from `bin/` into the build's `release/` dir. (`cpack -G TGZ` is not usable: it embeds the absolute build path in the archive.)
 
 ---
 
-## 4. Build the `.AppImage`
+## 5. Build the `.AppImage`
 
 The AppImage is produced from the `.tar.gz` of the release using [`pkg2appimage`](https://github.com/AppImageCommunity/pkg2appimage).
 
@@ -141,7 +170,7 @@ The AppImage is produced from the `.tar.gz` of the release using [`pkg2appimage`
 
 ---
 
-## 5. Upload
+## 6. Upload
 
 Attach the `.deb`, `.tar.xz` and `.AppImage` to the **GitHub release** for that version — see [Releasing Bforartists](https://github.com/Bforartists/Bforartists/wiki/Releasing-Bforartists).
 
