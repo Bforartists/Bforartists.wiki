@@ -33,6 +33,7 @@
 - 🤝 **Contributing & Community**
   - 🚀 [Become a Developer](https://github.com/Bforartists/Bforartists/wiki/Become-a-Developer)
   - 🧠 [Git Workflow & Know-How](https://github.com/Bforartists/Bforartists/wiki/Git-Workflow)
+  - 🧪 [Pull Request Test Builds](https://github.com/Bforartists/Bforartists/wiki/Pull-Request-Test-Builds)
   - 🤝 [Contributing](https://github.com/Bforartists/Bforartists/wiki/Contributing)
   - 📜 [Development Guide of Conduct, Rules and Guidelines](https://github.com/Bforartists/Bforartists/wiki/Development-Guide-of-Conduct,-Rules-and-Guidelines)
   - 🐛 [Bug Reporting Guide](https://github.com/Bforartists/Bforartists/wiki/Bug-reporting-guide)

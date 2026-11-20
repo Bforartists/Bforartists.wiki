@@ -12,6 +12,7 @@ Bforartists is built by volunteers. Whether you write code, package builds, tran
 |------|----------------|
 | 🚀 **Become a developer** | [Register and get commit access](https://github.com/Bforartists/Bforartists/wiki/Become-a-Developer) |
 | 🧠 **Git conventions** | [Git Workflow & Know-How](https://github.com/Bforartists/Bforartists/wiki/Git-Workflow) |
+| 🧪 **Test builds** | [Pull Request Test Builds](https://github.com/Bforartists/Bforartists/wiki/Pull-Request-Test-Builds): build a pull request on all platforms with a comment |
 | 💻 **Code** | Clone the [Bforartists repository](https://github.com/Bforartists/Bforartists) and follow [Developer Quick Start](https://github.com/Bforartists/Bforartists/wiki/Developer-Quick-Start) |
 | 🔀 **Maintenance / merges** | [Merging Blender into Bforartists](https://github.com/Bforartists/Bforartists/wiki/Maintenance-Merging-Blender-into-Bforartists) |
 | 📦 **Packaging** | [Releasing Bforartists](https://github.com/Bforartists/Bforartists/wiki/Releasing-Bforartists) · [Linux packages](https://github.com/Bforartists/Bforartists/wiki/Building-Linux-Packages) · [MSIX](https://github.com/Bforartists/Bforartists/wiki/How-to-create-a-.msix-file-for-the-Windows-Store) |

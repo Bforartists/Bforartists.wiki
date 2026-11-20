@@ -42,7 +42,7 @@ git checkout -b "#3008"       # create and switch to the task branch
 4. Do the code.
 5. Compile to confirm nothing is broken (`lite` is fine for mostly‑GUI work).
 6. Commit with the `#number` in the message.
-7. Create a pull request.
+7. Create a pull request. To compile it on all platforms, comment `build` on it (see [Pull Request Test Builds](https://github.com/Bforartists/Bforartists/wiki/Pull-Request-Test-Builds)).
 8. Resolve any conflicts.
 9. Update documentation (or open a docs task in the **Manual** tracker).
 10. Close the task and label it **`Fixed`**.
