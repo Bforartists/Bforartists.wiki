@@ -54,6 +54,8 @@ Full guide: [Building Bforartists on Windows](https://github.com/Bforartists/Bfo
 
 Full guide: [Building Linux Packages](https://github.com/Bforartists/Bforartists/wiki/Building-Linux-Packages) (`.deb`, `.tar.xz`, `.AppImage`).
 
+> 💡 **On a Windows PC:** one command builds the release branch in Rocky Linux 8 (WSL) and makes all three packages: `bforartists_wsl_builder.ps1 release -Distro BfaBuild -Branch Bfa5v#.#.#`. See [Building Linux Releases in WSL](https://github.com/Bforartists/Bforartists/wiki/Building-Linux-Releases-in-WSL).
+
 1. Build the Linux release with CUDA / OptiX / HIP enabled.
 2. Produce the `.deb`, `.tar.xz` and `.AppImage`.
 3. Test each one before uploading.

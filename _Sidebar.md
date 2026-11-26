@@ -5,6 +5,7 @@
   - 🧰 [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup)
 - 🏗️ **Building**
   - 🪟 [Building Bforartists on Windows](https://github.com/Bforartists/Bforartists/wiki/Building-Bforartists-on-Windows)
+  - 🐧 [Building Linux Releases in WSL](https://github.com/Bforartists/Bforartists/wiki/Building-Linux-Releases-in-WSL)
   - 🐧 [Building on Rocky8 Linux](https://github.com/Bforartists/Bforartists/wiki/Building-a-Bforartists-(or-Blender)-3.5-release-build-on-Rocky8-Linux)
   - 📜 [Batch Script Rendering (Windows)](https://github.com/Bforartists/Bforartists/wiki/Batch-Script-Rendering-Windows)
 - ⚙️ **GPU & Dependencies**
@@ -20,6 +21,7 @@
   - 🪟 [MSIX for the Windows Store](https://github.com/Bforartists/Bforartists/wiki/How-to-create-a-.msix-file-for-the-Windows-Store)
   - 📚 [Preparing Documentation for a Release](https://github.com/Bforartists/Bforartists/wiki/How-to-prepare-documentation-for-a-release)
 - 🔧 **Maintenance**
+  - 🔁 [Maintenance Routine (weekly & release)](https://github.com/Bforartists/Bforartists/wiki/Maintenance-Routine)
   - 🔀 [Merging Blender into Bforartists](https://github.com/Bforartists/Bforartists/wiki/Maintenance-Merging-Blender-into-Bforartists)
   - 📝 [Weekly Reports & Documentation](https://github.com/Bforartists/Bforartists/wiki/Weekly-Reports)
   - 🎨 [Compiling Theme Changes](https://github.com/Bforartists/Bforartists/wiki/Compiling-Theme-Changes)

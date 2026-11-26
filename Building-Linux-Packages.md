@@ -6,6 +6,8 @@
 
 All three come from the **same release build** — build once, then package it as many ways as you need. Run everything from a **Linux release build** (Ubuntu or Rocky/Fedora).
 
+> 🪟 **Building from Windows?** [Building Linux Releases in WSL](https://github.com/Bforartists/Bforartists/wiki/Building-Linux-Releases-in-WSL) does the build and all three packages with one command, in Rocky Linux 8.
+
 > 💡 Start from a release build that has the GPU backends enabled — see [Dependencies & GPU Setup](https://github.com/Bforartists/Bforartists/wiki/Dependencies-and-GPU-Setup).
 
 ---
